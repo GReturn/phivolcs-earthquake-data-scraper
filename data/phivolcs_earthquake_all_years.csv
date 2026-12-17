@@ -133418,44 +133418,80 @@
 01 November 2026 - 12:16 AM-11.2700-124.5700-2.3,01 November 2026 - 12:16 AM,11.27,124.57,2.0,2.3,009  km S 71° W of Capoocan (Leyte),November,2026
 01 November 2026 - 12:16 AM-5.9800-125.3900-1.8,01 November 2026 - 12:16 AM,5.98,125.39,24.0,1.8,011  km N 87° E of Malapatan (Sarangani),November,2026
 01 November 2026 - 12:05 AM-15.3400-122.1400-1.9,01 November 2026 - 12:05 AM,15.34,122.14,25.0,1.9,056  km N 38° E of Panukulan (Quezon),November,2026
-16 December 2026 - 07:51 PM-8.9200-126.7000-4.9,16 December 2026 - 07:51 PM,8.92,126.7,10.0,4.9,043  km N 89° E of Cagwait (Surigao Del Sur),December,2026
+17 December 2026 - 02:33 PM-13.8700-120.6000-1.6,17 December 2026 - 02:33 PM,13.87,120.6,111.0,1.6,005  km N 40° W of Calatagan (Batangas),December,2026
+17 December 2026 - 12:20 PM-14.9800-119.7500-2.5,17 December 2026 - 12:20 PM,14.98,119.75,2.0,2.5,035  km S 76° W of San Felipe (Zambales),December,2026
+17 December 2026 - 12:18 PM-15.6400-119.8500-1.7,17 December 2026 - 12:18 PM,15.64,119.85,21.0,1.7,008  km N 83° W of Candelaria (Zambales),December,2026
+17 December 2026 - 12:08 PM-15.3900-119.5400-1.8,17 December 2026 - 12:08 PM,15.39,119.54,32.0,1.8,040  km S 82° W of Palauig (Zambales),December,2026
+17 December 2026 - 11:49 AM-9.1600-121.7000-1.9,17 December 2026 - 11:49 AM,9.16,121.7,36.0,1.9,072  km S 50° E of Cagayancillo (Palawan),December,2026
+17 December 2026 - 11:41 AM-5.6000-125.3500-2.8,17 December 2026 - 11:41 AM,5.6,125.35,19.0,2.8,019  km S 12° E of Glan (Sarangani),December,2026
+17 December 2026 - 11:34 AM-9.2300-125.8400-1.5,17 December 2026 - 11:34 AM,9.23,125.84,27.0,1.5,014  km S 77° W of Madrid (Surigao Del Sur),December,2026
+17 December 2026 - 11:00 AM-5.9100-126.0200-2.3,17 December 2026 - 11:00 AM,5.91,126.02,136.0,2.3,042  km East of Jose Abad Santos (Davao Occidental),December,2026
+17 December 2026 - 09:44 AM-5.7200-126.9600-2.6,17 December 2026 - 09:44 AM,5.72,126.96,15.0,2.6,143  km S 44° E of Governor Generoso (Davao Oriental),December,2026
+17 December 2026 - 09:19 AM-15.3400-119.9200-1.4,17 December 2026 - 09:19 AM,15.34,119.92,39.0,1.4,006  km N 76° W of Iba (Zambales),December,2026
+17 December 2026 - 06:02 AM-17.2600-119.9100-3.6,17 December 2026 - 06:02 AM,17.26,119.91,9.0,3.6,057  km S 86° W of Santiago (Ilocos Sur),December,2026
+17 December 2026 - 05:36 AM-5.7900-126.4400-2.0,17 December 2026 - 05:36 AM,5.79,126.44,50.0,2.0,089  km S 81° E of Jose Abad Santos (Davao Occidental),December,2026
+17 December 2026 - 05:04 AM-12.3400-123.9000-1.9,17 December 2026 - 05:04 AM,12.34,123.9,26.0,1.9,016  km S 57° E of Batuan (Masbate),December,2026
+17 December 2026 - 04:46 AM-11.2900-124.5900-1.6,17 December 2026 - 04:46 AM,11.29,124.59,6.0,1.6,005  km S 89° W of Capoocan (Leyte),December,2026
+17 December 2026 - 04:17 AM-5.5100-125.4000-2.4,17 December 2026 - 04:17 AM,5.51,125.4,33.0,2.4,009  km N 63° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+17 December 2026 - 04:11 AM-9.2400-122.8100-2.3,17 December 2026 - 04:11 AM,9.24,122.81,18.0,2.3,012  km S 28° W of Santa Catalina (Negros Oriental),December,2026
+17 December 2026 - 04:03 AM-11.9600-125.0200-2.2,17 December 2026 - 04:03 AM,11.96,125.02,27.0,2.2,010  km S 01° W of San Jose De Buan (Samar),December,2026
+17 December 2026 - 03:49 AM-6.4300-125.2300-2.1,17 December 2026 - 03:49 AM,6.43,125.23,26.0,2.1,007  km N 38° W of Malungon (Sarangani),December,2026
+17 December 2026 - 03:42 AM-11.0300-123.9700-1.9,17 December 2026 - 03:42 AM,11.03,123.97,4.0,1.9,006  km S 30° W of City Of Bogo (Cebu),December,2026
+17 December 2026 - 03:32 AM-11.0300-124.0000-1.6,17 December 2026 - 03:32 AM,11.03,124.0,2.0,1.6,004  km S 10° E of City Of Bogo (Cebu),December,2026
+17 December 2026 - 03:23 AM-8.9800-126.1000-2.0,17 December 2026 - 03:23 AM,8.98,126.1,25.0,2.0,008  km N 66° E of San Miguel (Surigao Del Sur),December,2026
+17 December 2026 - 03:20 AM-5.9500-126.7300-2.6,17 December 2026 - 03:20 AM,5.95,126.73,33.0,2.6,107  km S 43° E of Governor Generoso (Davao Oriental),December,2026
+17 December 2026 - 02:47 AM-14.0400-120.9900-1.5,17 December 2026 - 02:47 AM,14.04,120.99,3.0,1.5,003  km N 11° W of Taal Volcano Island (San Nicolas / Talisay) (Batangas),December,2026
+17 December 2026 - 02:45 AM-5.3300-125.2500-2.7,17 December 2026 - 02:45 AM,5.33,125.25,36.0,2.7,021  km S 66° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+17 December 2026 - 02:45 AM-17.6600-120.6800-1.6,17 December 2026 - 02:45 AM,17.66,120.68,33.0,1.6,002  km S 04° E of La Paz (Abra),December,2026
+17 December 2026 - 01:35 AM-18.5600-121.7000-2.0,17 December 2026 - 01:35 AM,18.56,121.7,7.0,2.0,024  km N 16° E of Aparri (Cagayan),December,2026
+17 December 2026 - 01:15 AM-13.7600-124.3800-1.8,17 December 2026 - 01:15 AM,13.76,124.38,53.0,1.8,003  km S 28° W of Gigmoto (Catanduanes),December,2026
+17 December 2026 - 12:44 AM-11.3300-124.5800-1.6,17 December 2026 - 12:44 AM,11.33,124.58,9.0,1.6,008  km N 56° W of Capoocan (Leyte),December,2026
+17 December 2026 - 12:42 AM-9.8500-123.8900-1.8,17 December 2026 - 12:42 AM,9.85,123.89,33.0,1.8,004  km S 22° E of Calape (Bohol),December,2026
+16 December 2026 - 11:38 PM-13.0800-120.6000-1.9,16 December 2026 - 11:38 PM,13.08,120.6,20.0,1.9,013  km S 88° W of Santa Cruz (Occidental Mindoro),December,2026
+16 December 2026 - 11:22 PM-9.9800-126.2700-1.4,16 December 2026 - 11:22 PM,9.98,126.27,22.0,1.4,021  km N 76° E of San Isidro (Surigao Del Norte),December,2026
+16 December 2026 - 11:11 PM-12.5200-118.7900-2.1,16 December 2026 - 11:11 PM,12.52,118.79,17.0,2.1,132  km N 71° W of Busuanga (Palawan),December,2026
+16 December 2026 - 10:11 PM-11.0700-124.0400-2.0,16 December 2026 - 10:11 PM,11.07,124.04,6.0,2.0,007  km N 72° E of City Of Bogo (Cebu),December,2026
+16 December 2026 - 10:10 PM-11.0700-124.0400-2.1,16 December 2026 - 10:10 PM,11.07,124.04,2.0,2.1,007  km N 78° E of City Of Bogo (Cebu),December,2026
+16 December 2026 - 09:47 PM-14.0500-120.4800-2.4,16 December 2026 - 09:47 PM,14.05,120.48,111.0,2.4,016  km S 80° W of Nasugbu (Batangas),December,2026
+16 December 2026 - 07:58 PM-10.8500-123.9500-2.5,16 December 2026 - 07:58 PM,10.85,123.95,1.0,2.5,009  km N 82° W of Borbon (Cebu),December,2026
+16 December 2026 - 07:51 PM-8.9900-126.5300-4.8,16 December 2026 - 07:51 PM,8.99,126.53,13.0,4.8,026  km N 72° E of Cagwait (Surigao Del Sur),December,2026
 16 December 2026 - 07:18 PM-9.7300-123.8600-2.0,16 December 2026 - 07:18 PM,9.73,123.86,33.0,2.0,002  km N 55° W of Cortes (Bohol),December,2026
 16 December 2026 - 06:24 PM-5.6800-125.2800-2.5,16 December 2026 - 06:24 PM,5.68,125.28,33.0,2.5,018  km S 26° E of Glan (Sarangani),December,2026
-16 December 2026 - 06:14 PM-12.4400-123.6100-1.5,16 December 2026 - 06:14 PM,12.44,123.61,87.0,1.5,008  km N 11° W of City Of Masbate (Masbate),December,2026
-16 December 2026 - 05:48 PM-9.2300-125.6400-1.9,16 December 2026 - 05:48 PM,9.23,125.64,29.0,1.9,010  km S 65° E of Santiago (Agusan Del Norte),December,2026
-16 December 2026 - 05:02 PM-9.6400-125.9200-2.3,16 December 2026 - 05:02 PM,9.64,125.92,151.0,2.3,005  km N 60° W of Socorro (Surigao Del Norte),December,2026
+16 December 2026 - 06:14 PM-12.3500-123.7700-2.4,16 December 2026 - 06:14 PM,12.35,123.77,8.0,2.4,016  km S 83° E of City Of Masbate (Masbate),December,2026
+16 December 2026 - 05:48 PM-9.3200-125.6000-2.2,16 December 2026 - 05:48 PM,9.32,125.6,11.0,2.2,008  km N 39° E of Santiago (Agusan Del Norte),December,2026
+16 December 2026 - 05:02 PM-9.6500-125.7400-2.3,16 December 2026 - 05:02 PM,9.65,125.74,138.0,2.3,007  km N 39° E of Gigaquit (Surigao Del Norte),December,2026
 16 December 2026 - 03:25 PM-13.7000-120.8800-1.6,16 December 2026 - 03:25 PM,13.7,120.88,20.0,1.6,005  km N 09° E of Tingloy (Batangas),December,2026
-16 December 2026 - 03:05 PM-6.2400-127.1100-2.5,16 December 2026 - 03:05 PM,6.24,127.11,97.0,2.5,115  km S 39° E of Tarragona (Davao Oriental),December,2026
+16 December 2026 - 03:05 PM-6.3000-127.0200-2.6,16 December 2026 - 03:05 PM,6.3,127.02,66.0,2.6,104  km S 37° E of Tarragona (Davao Oriental),December,2026
 16 December 2026 - 02:23 PM-17.5800-122.4100-1.6,16 December 2026 - 02:23 PM,17.58,122.41,29.0,1.6,029  km N 41° E of Maconacon (Isabela),December,2026
-16 December 2026 - 12:25 PM-11.1800-124.1800-2.5,16 December 2026 - 12:25 PM,11.18,124.18,9.0,2.5,026  km N 56° E of City Of Bogo (Cebu),December,2026
+16 December 2026 - 12:25 PM-11.1800-124.1600-2.5,16 December 2026 - 12:25 PM,11.18,124.16,10.0,2.5,025  km N 53° E of City Of Bogo (Cebu),December,2026
 16 December 2026 - 12:08 PM-8.9800-126.5700-2.3,16 December 2026 - 12:08 PM,8.98,126.57,12.0,2.3,030  km N 77° E of Cagwait (Surigao Del Sur),December,2026
 16 December 2026 - 11:54 AM-6.0000-126.5800-2.0,16 December 2026 - 11:54 AM,6.0,126.58,20.0,2.0,091  km S 38° E of Governor Generoso (Davao Oriental),December,2026
-16 December 2026 - 11:34 AM-9.4600-122.5100-1.8,16 December 2026 - 11:34 AM,9.46,122.51,19.0,1.8,016  km S 16° E of Hinoba-an (Negros Occidental),December,2026
-16 December 2026 - 10:29 AM-8.5000-126.5600-2.0,16 December 2026 - 10:29 AM,8.5,126.56,22.0,2.0,029  km N 59° E of Hinatuan (Surigao Del Sur),December,2026
+16 December 2026 - 11:34 AM-9.3300-122.5600-1.8,16 December 2026 - 11:34 AM,9.33,122.56,20.0,1.8,012  km S 48° W of Basay (Negros Oriental),December,2026
+16 December 2026 - 10:29 AM-8.5000-126.5600-2.1,16 December 2026 - 10:29 AM,8.5,126.56,21.0,2.1,029  km N 58° E of Hinatuan (Surigao Del Sur),December,2026
 16 December 2026 - 10:28 AM-5.6700-125.3200-1.6,16 December 2026 - 10:28 AM,5.67,125.32,22.0,1.6,021  km S 36° E of Glan (Sarangani),December,2026
 16 December 2026 - 10:22 AM-7.7200-126.8700-2.3,16 December 2026 - 10:22 AM,7.72,126.87,28.0,2.3,038  km N 65° E of Baganga (Davao Oriental),December,2026
 16 December 2026 - 09:53 AM-5.6000-125.3300-2.2,16 December 2026 - 09:53 AM,5.6,125.33,10.0,2.2,021  km N 47° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 09:23 AM-5.5100-126.1700-2.8,16 December 2026 - 09:23 AM,5.51,126.17,43.0,2.8,073  km S 53° E of Jose Abad Santos (Davao Occidental),December,2026
 16 December 2026 - 07:15 AM-5.5900-125.3800-2.0,16 December 2026 - 07:15 AM,5.59,125.38,17.0,2.0,017  km N 37° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 07:04 AM-12.7500-124.9300-1.8,16 December 2026 - 07:04 AM,12.75,124.93,48.0,1.8,020  km North of Pambujan (Northern Samar),December,2026
-16 December 2026 - 06:59 AM-8.2300-123.2900-2.0,16 December 2026 - 06:59 AM,8.23,123.29,6.0,2.0,011  km N 35° W of Dumingag (Zamboanga Del Sur),December,2026
-16 December 2026 - 06:55 AM-17.4900-120.1900-2.2,16 December 2026 - 06:55 AM,17.49,120.19,22.0,2.2,022  km S 73° W of Caoayan (Ilocos Sur),December,2026
+16 December 2026 - 06:59 AM-8.2500-123.2800-2.3,16 December 2026 - 06:59 AM,8.25,123.28,6.0,2.3,012  km N 33° W of Dumingag (Zamboanga Del Sur),December,2026
+16 December 2026 - 06:55 AM-17.4500-120.1700-2.0,16 December 2026 - 06:55 AM,17.45,120.17,23.0,2.0,025  km S 65° W of Caoayan (Ilocos Sur),December,2026
 16 December 2026 - 05:57 AM-9.5000-126.2700-1.7,16 December 2026 - 05:57 AM,9.5,126.27,31.0,1.7,026  km N 18° E of Cortes (Surigao Del Sur),December,2026
 16 December 2026 - 05:33 AM-5.5800-125.2900-2.0,16 December 2026 - 05:33 AM,5.58,125.29,6.0,2.0,024  km N 38° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
-16 December 2026 - 04:52 AM-5.4200-125.5300-1.6,16 December 2026 - 04:52 AM,5.42,125.53,32.0,1.6,008  km S 47° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+16 December 2026 - 04:52 AM-5.4900-125.4300-1.6,16 December 2026 - 04:52 AM,5.49,125.43,20.0,1.6,005  km N 62° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 04:49 AM-5.4100-125.2800-2.3,16 December 2026 - 04:49 AM,5.41,125.28,33.0,2.3,016  km S 89° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 04:35 AM-5.2100-125.5300-2.2,16 December 2026 - 04:35 AM,5.21,125.53,5.0,2.2,026  km S 29° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 04:34 AM-5.9500-124.4800-1.5,16 December 2026 - 04:34 AM,5.95,124.48,32.0,1.5,012  km S 09° W of Maitum (Sarangani),December,2026
-16 December 2026 - 04:32 AM-5.3700-125.4700-2.2,16 December 2026 - 04:32 AM,5.37,125.47,31.0,2.2,007  km S 47° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+16 December 2026 - 04:32 AM-5.4400-125.4400-2.3,16 December 2026 - 04:32 AM,5.44,125.44,33.0,2.3,003  km N 30° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 04:31 AM-6.4000-126.5700-1.7,16 December 2026 - 04:31 AM,6.4,126.57,21.0,1.7,062  km S 62° E of Governor Generoso (Davao Oriental),December,2026
 16 December 2026 - 04:28 AM-5.4600-125.4500-1.7,16 December 2026 - 04:28 AM,5.46,125.45,33.0,1.7,003  km S 57° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 04:25 AM-5.1500-125.8500-2.3,16 December 2026 - 04:25 AM,5.15,125.85,13.0,2.3,055  km S 50° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
-16 December 2026 - 04:12 AM-5.5700-125.3400-3.0,16 December 2026 - 04:12 AM,5.57,125.34,19.0,3.0,018  km N 52° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+16 December 2026 - 04:12 AM-5.6000-125.3600-3.1,16 December 2026 - 04:12 AM,5.6,125.36,10.0,3.1,019  km N 42° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 04:02 AM-5.9300-125.8100-3.9,16 December 2026 - 04:02 AM,5.93,125.81,163.0,3.9,019  km N 84° E of Jose Abad Santos (Davao Occidental),December,2026
 16 December 2026 - 03:58 AM-5.4500-125.5000-1.8,16 December 2026 - 03:58 AM,5.45,125.5,32.0,1.8,004  km S 45° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 03:53 AM-9.2500-122.3200-2.1,16 December 2026 - 03:53 AM,9.25,122.32,8.0,2.1,039  km S 64° W of Basay (Negros Oriental),December,2026
-16 December 2026 - 03:40 AM-13.4000-125.6800-2.6,16 December 2026 - 03:40 AM,13.4,125.68,34.0,2.6,113  km N 24° E of Mapanas (Northern Samar),December,2026
-16 December 2026 - 02:50 AM-16.5900-119.9900-2.4,16 December 2026 - 02:50 AM,16.59,119.99,23.0,2.4,025  km N 26° E of Bolinao (Pangasinan),December,2026
+16 December 2026 - 03:40 AM-13.3300-125.6400-2.7,16 December 2026 - 03:40 AM,13.33,125.64,29.0,2.7,104  km N 24° E of Mapanas (Northern Samar),December,2026
+16 December 2026 - 02:50 AM-16.5900-120.1200-2.2,16 December 2026 - 02:50 AM,16.59,120.12,27.0,2.2,019  km S 81° W of City Of San Fernando (La Union),December,2026
 16 December 2026 - 02:48 AM-6.3500-126.3400-2.3,16 December 2026 - 02:48 AM,6.35,126.34,51.0,2.3,045  km S 41° E of Governor Generoso (Davao Oriental),December,2026
 16 December 2026 - 02:41 AM-5.4700-125.3700-1.5,16 December 2026 - 02:41 AM,5.47,125.37,34.0,1.5,008  km N 42° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 02:26 AM-5.4600-125.2900-2.0,16 December 2026 - 02:26 AM,5.46,125.29,36.0,2.0,016  km N 70° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
@@ -133468,7 +133504,7 @@
 16 December 2026 - 01:05 AM-6.5900-125.2700-3.5,16 December 2026 - 01:05 AM,6.59,125.27,12.0,3.5,004  km S 17° E of Kiblawan (Davao Del Sur),December,2026
 16 December 2026 - 12:34 AM-5.6000-125.2700-3.9,16 December 2026 - 12:34 AM,5.6,125.27,2.0,3.9,028  km N 39° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 16 December 2026 - 12:23 AM-9.4500-126.2300-2.6,16 December 2026 - 12:23 AM,9.45,126.23,15.0,2.6,020  km N 12° E of Cortes (Surigao Del Sur),December,2026
-16 December 2026 - 12:19 AM-10.7400-126.1800-2.8,16 December 2026 - 12:19 AM,10.74,126.18,28.0,2.8,050  km S 89° E of Homonhon Island (Guiuan) (Eastern Samar),December,2026
+16 December 2026 - 12:18 AM-10.8700-126.3500-3.4,16 December 2026 - 12:18 AM,10.87,126.35,3.0,3.4,071  km N 78° E of Homonhon Island (Guiuan) (Eastern Samar),December,2026
 15 December 2026 - 11:58 PM-5.7700-125.9400-3.6,15 December 2026 - 11:58 PM,5.77,125.94,109.0,3.6,036  km S 65° E of Jose Abad Santos (Davao Occidental),December,2026
 15 December 2026 - 11:27 PM-9.7100-126.2400-1.5,15 December 2026 - 11:27 PM,9.71,126.24,21.0,1.5,012  km S 47° E of General Luna (Surigao Del Norte),December,2026
 15 December 2026 - 11:15 PM-5.4600-125.3900-1.9,15 December 2026 - 11:15 PM,5.46,125.39,32.0,1.9,006  km N 33° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
