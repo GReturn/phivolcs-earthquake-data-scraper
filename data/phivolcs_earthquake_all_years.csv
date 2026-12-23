@@ -133418,37 +133418,142 @@
 01 November 2026 - 12:16 AM-11.2700-124.5700-2.3,01 November 2026 - 12:16 AM,11.27,124.57,2.0,2.3,009  km S 71° W of Capoocan (Leyte),November,2026
 01 November 2026 - 12:16 AM-5.9800-125.3900-1.8,01 November 2026 - 12:16 AM,5.98,125.39,24.0,1.8,011  km N 87° E of Malapatan (Sarangani),November,2026
 01 November 2026 - 12:05 AM-15.3400-122.1400-1.9,01 November 2026 - 12:05 AM,15.34,122.14,25.0,1.9,056  km N 38° E of Panukulan (Quezon),November,2026
-22 December 2026 - 02:16 PM-12.5100-123.5400-2.4,22 December 2026 - 02:16 PM,12.51,123.54,4.0,2.4,007  km N 51° E of Baleno (Masbate),December,2026
-22 December 2026 - 01:50 PM-9.2900-122.6300-2.1,22 December 2026 - 01:50 PM,9.29,122.63,14.0,2.1,019  km S 70° W of Basay (Negros Oriental),December,2026
-22 December 2026 - 11:59 AM-9.5900-126.3600-2.7,22 December 2026 - 11:59 AM,9.59,126.36,11.0,2.7,031  km S 47° E of General Luna (Surigao Del Norte),December,2026
-22 December 2026 - 11:04 AM-11.1400-124.1400-3.6,22 December 2026 - 11:04 AM,11.14,124.14,11.0,3.6,020  km N 59° E of City Of Bogo (Cebu),December,2026
-22 December 2026 - 10:45 AM-9.1100-126.8000-1.6,22 December 2026 - 10:45 AM,9.11,126.8,7.0,1.6,058  km N 74° E of Bayabas (Surigao Del Sur),December,2026
+23 December 2026 - 03:26 PM-6.4600-126.3300-4.2,23 December 2026 - 03:26 PM,6.46,126.33,131.0,4.2,035  km S 52° E of Governor Generoso (Davao Oriental),December,2026
+23 December 2026 - 02:47 PM-10.4300-123.2800-1.7,23 December 2026 - 02:47 PM,10.43,123.28,29.0,1.7,008  km N 55° E of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 02:24 PM-12.1400-124.4400-2.3,23 December 2026 - 02:24 PM,12.14,124.44,5.0,2.3,019  km N 65° W of City Of Calbayog (Samar),December,2026
+23 December 2026 - 02:09 PM-10.5000-123.0900-1.7,23 December 2026 - 02:09 PM,10.5,123.09,29.0,1.7,019  km N 48° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:10 PM-12.4600-123.5700-1.6,23 December 2026 - 01:10 PM,12.46,123.57,35.0,1.6,008  km S 77° E of Baleno (Masbate),December,2026
+23 December 2026 - 12:43 PM-10.3900-123.0500-2.3,23 December 2026 - 12:43 PM,10.39,123.05,25.0,2.3,008  km N 29° E of La Castellana (Negros Occidental),December,2026
+23 December 2026 - 12:42 PM-10.5500-123.1200-1.4,23 December 2026 - 12:42 PM,10.55,123.12,34.0,1.4,010  km S 54° E of Murcia (Negros Occidental),December,2026
+23 December 2026 - 12:36 PM-10.6600-123.0600-1.4,23 December 2026 - 12:36 PM,10.66,123.06,33.0,1.4,006  km N 19° E of Murcia (Negros Occidental),December,2026
+23 December 2026 - 12:25 PM-5.7200-125.1600-2.4,23 December 2026 - 12:25 PM,5.72,125.16,15.0,2.4,012  km S 24° W of Glan (Sarangani),December,2026
+23 December 2026 - 11:46 AM-15.0000-122.4500-1.9,23 December 2026 - 11:46 AM,15.0,122.45,5.0,1.9,035  km N 20° E of Jomalig (Quezon),December,2026
+23 December 2026 - 10:01 AM-10.4800-122.9700-1.8,23 December 2026 - 10:01 AM,10.48,122.97,4.0,1.8,008  km N 42° E of City Of La Carlota (Negros Occidental),December,2026
+23 December 2026 - 09:17 AM-18.8100-120.7500-2.0,23 December 2026 - 09:17 AM,18.81,120.75,2.0,2.0,027  km N 06° W of Pagudpud (Ilocos Norte),December,2026
+23 December 2026 - 09:10 AM-15.9800-121.9400-1.6,23 December 2026 - 09:10 AM,15.98,121.94,18.0,1.6,018  km S 05° W of Dinalungan (Aurora),December,2026
+23 December 2026 - 08:39 AM-10.2800-123.2000-2.2,23 December 2026 - 08:39 AM,10.28,123.2,12.0,2.2,011  km S 07° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 08:33 AM-17.5800-122.4800-2.2,23 December 2026 - 08:33 AM,17.58,122.48,24.0,2.2,034  km N 50° E of Maconacon (Isabela),December,2026
+23 December 2026 - 08:26 AM-10.4400-123.2600-1.7,23 December 2026 - 08:26 AM,10.44,123.26,7.0,1.7,007  km N 38° E of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 08:16 AM-10.4300-123.2200-1.8,23 December 2026 - 08:16 AM,10.43,123.22,3.0,1.8,004  km North of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 06:25 AM-10.4200-123.2100-2.1,23 December 2026 - 06:25 AM,10.42,123.21,7.0,2.1,004  km N 12° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 06:14 AM-10.4400-123.2500-1.7,23 December 2026 - 06:14 AM,10.44,123.25,3.0,1.7,006  km N 32° E of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 06:03 AM-10.4000-123.1100-2.0,23 December 2026 - 06:03 AM,10.4,123.11,8.0,2.0,012  km N 84° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 05:26 AM-10.5500-122.9800-2.2,23 December 2026 - 05:26 AM,10.55,122.98,5.0,2.2,009  km S 51° W of Murcia (Negros Occidental),December,2026
+23 December 2026 - 05:20 AM-9.7800-126.6800-2.0,23 December 2026 - 05:20 AM,9.78,126.68,33.0,2.0,057  km S 90° E of General Luna (Surigao Del Norte),December,2026
+23 December 2026 - 05:11 AM-7.3200-126.7900-2.9,23 December 2026 - 05:11 AM,7.32,126.79,5.0,2.9,025  km S 89° E of Caraga (Davao Oriental),December,2026
+23 December 2026 - 05:10 AM-10.4000-123.1200-2.9,23 December 2026 - 05:10 AM,10.4,123.12,10.0,2.9,010  km N 81° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 05:04 AM-10.3800-123.2400-1.6,23 December 2026 - 05:04 AM,10.38,123.24,2.0,1.6,004  km S 74° E of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 04:54 AM-10.3200-123.1500-1.7,23 December 2026 - 04:54 AM,10.32,123.15,11.0,1.7,011  km N 56° E of Moises Padilla (Negros Occidental),December,2026
+23 December 2026 - 04:47 AM-12.5600-125.0700-1.5,23 December 2026 - 04:47 AM,12.56,125.07,10.0,1.5,005  km N 75° W of Palapag (Northern Samar),December,2026
+23 December 2026 - 04:46 AM-10.4100-123.1300-3.0,23 December 2026 - 04:46 AM,10.41,123.13,6.0,3.0,009  km N 74° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 04:13 AM-10.4200-123.1800-1.8,23 December 2026 - 04:13 AM,10.42,123.18,3.0,1.8,006  km N 45° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 04:05 AM-2.5800-122.2900-3.5,23 December 2026 - 04:05 AM,2.58,122.29,12.0,3.5,351  km S 35° E of South Ubian (Tawi-tawi),December,2026
+23 December 2026 - 03:55 AM-5.5500-125.0700-1.9,23 December 2026 - 03:55 AM,5.55,125.07,11.0,1.9,033  km S 27° W of Glan (Sarangani),December,2026
+23 December 2026 - 03:53 AM-8.2700-123.3600-2.3,23 December 2026 - 03:53 AM,8.27,123.36,18.0,2.3,012  km N 08° E of Dumingag (Zamboanga Del Sur),December,2026
+23 December 2026 - 03:45 AM-10.4100-123.1200-2.6,23 December 2026 - 03:45 AM,10.41,123.12,5.0,2.6,011  km N 79° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 03:33 AM-20.3800-120.9900-2.7,23 December 2026 - 03:33 AM,20.38,120.99,2.0,2.7,092  km N 87° W of Sabtang (Batanes),December,2026
+23 December 2026 - 03:19 AM-10.4200-123.1500-1.7,23 December 2026 - 03:19 AM,10.42,123.15,4.0,1.7,008  km N 66° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 03:12 AM-10.4000-123.1600-2.1,23 December 2026 - 03:12 AM,10.4,123.16,5.0,2.1,006  km N 79° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 03:11 AM-10.3900-123.2000-1.4,23 December 2026 - 03:11 AM,10.39,123.2,4.0,1.4,002  km West of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 03:04 AM-10.4100-123.1100-1.7,23 December 2026 - 03:04 AM,10.41,123.11,7.0,1.7,012  km N 77° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 02:52 AM-9.6100-126.2700-2.2,23 December 2026 - 02:52 AM,9.61,126.27,33.0,2.2,023  km S 34° E of General Luna (Surigao Del Norte),December,2026
+23 December 2026 - 02:45 AM-10.4600-123.1900-2.0,23 December 2026 - 02:45 AM,10.46,123.19,4.0,2.0,008  km N 23° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 02:41 AM-2.8300-125.6700-3.7,23 December 2026 - 02:41 AM,2.83,125.67,29.0,3.7,287  km S 05° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+23 December 2026 - 02:31 AM-7.5400-126.5500-2.2,23 December 2026 - 02:31 AM,7.54,126.55,13.0,2.2,004  km S 26° W of Baganga (Davao Oriental),December,2026
+23 December 2026 - 02:29 AM-10.4100-123.1000-1.9,23 December 2026 - 02:29 AM,10.41,123.1,8.0,1.9,013  km N 43° E of La Castellana (Negros Occidental),December,2026
+23 December 2026 - 02:27 AM-7.5900-126.6200-1.9,23 December 2026 - 02:27 AM,7.59,126.62,19.0,1.9,007  km N 75° E of Baganga (Davao Oriental),December,2026
+23 December 2026 - 02:15 AM-18.7700-120.9500-1.7,23 December 2026 - 02:15 AM,18.77,120.95,23.0,1.7,023  km N 38° W of Claveria (Cagayan),December,2026
+23 December 2026 - 02:15 AM-10.4700-123.1700-1.7,23 December 2026 - 02:15 AM,10.47,123.17,5.0,1.7,010  km N 33° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 02:13 AM-7.5700-126.1100-2.1,23 December 2026 - 02:13 AM,7.57,126.11,33.0,2.1,004  km N 50° W of New Bataan (Davao De Oro),December,2026
+23 December 2026 - 02:10 AM-10.4500-123.1500-2.0,23 December 2026 - 02:10 AM,10.45,123.15,5.0,2.0,010  km N 48° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 02:09 AM-10.4000-123.1100-1.8,23 December 2026 - 02:09 AM,10.4,123.11,5.0,1.8,012  km N 81° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:53 AM-11.0700-124.1100-2.0,23 December 2026 - 01:53 AM,11.07,124.11,31.0,2.0,015  km N 81° E of City Of Bogo (Cebu),December,2026
+23 December 2026 - 01:49 AM-15.2400-119.8800-1.4,23 December 2026 - 01:49 AM,15.24,119.88,32.0,1.4,014  km S 48° W of Iba (Zambales),December,2026
+23 December 2026 - 01:34 AM-10.4100-123.2100-2.0,23 December 2026 - 01:34 AM,10.41,123.21,6.0,2.0,002  km N 21° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:33 AM-10.3900-123.1400-2.1,23 December 2026 - 01:33 AM,10.39,123.14,3.0,2.1,009  km N 85° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:32 AM-10.4100-123.1300-1.6,23 December 2026 - 01:32 AM,10.41,123.13,7.0,1.6,010  km N 76° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:24 AM-10.4100-123.1400-2.4,23 December 2026 - 01:24 AM,10.41,123.14,5.0,2.4,008  km N 74° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:24 AM-10.4400-123.1900-1.4,23 December 2026 - 01:24 AM,10.44,123.19,2.0,1.4,006  km N 27° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:22 AM-10.4400-123.1800-2.0,23 December 2026 - 01:22 AM,10.44,123.18,2.0,2.0,007  km N 34° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:11 AM-10.4100-123.1200-1.5,23 December 2026 - 01:11 AM,10.41,123.12,8.0,1.5,011  km N 78° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:05 AM-10.4200-123.2000-2.2,23 December 2026 - 01:05 AM,10.42,123.2,8.0,2.2,004  km N 24° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:03 AM-10.4000-123.1100-2.2,23 December 2026 - 01:03 AM,10.4,123.11,3.0,2.2,012  km N 84° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 01:00 AM-10.5300-123.0000-1.5,23 December 2026 - 01:00 AM,10.53,123.0,10.0,1.5,010  km S 26° W of Murcia (Negros Occidental),December,2026
+23 December 2026 - 12:51 AM-10.3400-123.2100-1.9,23 December 2026 - 12:51 AM,10.34,123.21,12.0,1.9,005  km S 14° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 12:49 AM-10.4300-123.1700-2.1,23 December 2026 - 12:49 AM,10.43,123.17,8.0,2.1,007  km N 49° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 12:40 AM-10.4200-123.1000-2.8,23 December 2026 - 12:40 AM,10.42,123.1,7.0,2.8,013  km N 73° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 12:32 AM-10.4000-123.1900-1.8,23 December 2026 - 12:32 AM,10.4,123.19,6.0,1.8,004  km N 62° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 12:25 AM-9.6500-126.1600-1.4,23 December 2026 - 12:25 AM,9.65,126.16,31.0,1.4,015  km S 01° W of General Luna (Surigao Del Norte),December,2026
+23 December 2026 - 12:19 AM-10.4500-123.2100-1.4,23 December 2026 - 12:19 AM,10.45,123.21,2.0,1.4,008  km N 03° W of City Of Canlaon (Negros Oriental),December,2026
+23 December 2026 - 12:08 AM-12.1000-121.4100-1.9,23 December 2026 - 12:08 AM,12.1,121.41,20.0,1.9,024  km N 38° W of Caluya (Antique),December,2026
+22 December 2026 - 11:57 PM-10.4300-123.1600-2.6,22 December 2026 - 11:57 PM,10.43,123.16,1.0,2.6,008  km N 57° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 11:56 PM-10.4300-123.1600-2.0,22 December 2026 - 11:56 PM,10.43,123.16,1.0,2.0,008  km N 53° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 11:56 PM-10.4200-123.1700-2.4,22 December 2026 - 11:56 PM,10.42,123.17,8.0,2.4,006  km N 57° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 11:47 PM-10.4300-123.1500-3.8,22 December 2026 - 11:47 PM,10.43,123.15,1.0,3.8,008  km N 55° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 11:30 PM-9.2200-122.2800-1.9,22 December 2026 - 11:30 PM,9.22,122.28,4.0,1.9,045  km S 62° W of Basay (Negros Oriental),December,2026
+22 December 2026 - 11:16 PM-9.5200-126.6900-1.9,22 December 2026 - 11:16 PM,9.52,126.69,36.0,1.9,061  km N 64° E of Cortes (Surigao Del Sur),December,2026
+22 December 2026 - 11:09 PM-4.9400-125.2600-3.0,22 December 2026 - 11:09 PM,4.94,125.26,33.0,3.0,056  km S 19° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
+22 December 2026 - 11:02 PM-9.7900-122.6900-1.5,22 December 2026 - 11:02 PM,9.79,122.69,30.0,1.5,007  km S 52° E of Candoni (Negros Occidental),December,2026
+22 December 2026 - 11:01 PM-10.4200-123.1600-3.0,22 December 2026 - 11:01 PM,10.42,123.16,1.0,3.0,007  km N 60° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:59 PM-10.4200-123.1700-2.5,22 December 2026 - 10:59 PM,10.42,123.17,4.0,2.5,006  km N 59° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:56 PM-10.3800-123.2300-1.9,22 December 2026 - 10:56 PM,10.38,123.23,3.0,1.9,001  km S 73° E of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:46 PM-10.4200-123.1600-2.2,22 December 2026 - 10:46 PM,10.42,123.16,1.0,2.2,008  km N 57° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:42 PM-9.9900-126.3500-1.8,22 December 2026 - 10:42 PM,9.99,126.35,45.0,1.8,029  km N 79° E of San Isidro (Surigao Del Norte),December,2026
+22 December 2026 - 10:38 PM-8.4500-127.3800-2.4,22 December 2026 - 10:38 PM,8.45,127.38,15.0,2.4,116  km N 85° E of Hinatuan (Surigao Del Sur),December,2026
+22 December 2026 - 10:38 PM-10.4200-123.1700-2.9,22 December 2026 - 10:38 PM,10.42,123.17,5.0,2.9,006  km N 57° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:36 PM-10.4300-123.5100-2.1,22 December 2026 - 10:36 PM,10.43,123.51,1.0,2.1,013  km S 57° E of City Of San Carlos (Negros Occidental),December,2026
+22 December 2026 - 10:34 PM-10.4300-123.1500-2.4,22 December 2026 - 10:34 PM,10.43,123.15,1.0,2.4,009  km N 53° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:31 PM-10.5400-123.2000-2.7,22 December 2026 - 10:31 PM,10.54,123.2,2.0,2.7,017  km N 07° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:26 PM-10.4200-123.1600-2.0,22 December 2026 - 10:26 PM,10.42,123.16,2.0,2.0,007  km N 61° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:23 PM-10.4300-123.1600-2.8,22 December 2026 - 10:23 PM,10.43,123.16,3.0,2.8,008  km N 55° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:18 PM-10.4200-123.1600-1.9,22 December 2026 - 10:18 PM,10.42,123.16,1.0,1.9,007  km N 58° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:13 PM-10.4100-123.1700-2.0,22 December 2026 - 10:13 PM,10.41,123.17,6.0,2.0,006  km N 63° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 10:01 PM-10.4300-123.1600-4.0,22 December 2026 - 10:01 PM,10.43,123.16,1.0,4.0,008  km N 52° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:56 PM-10.4300-123.1600-2.3,22 December 2026 - 09:56 PM,10.43,123.16,3.0,2.3,008  km N 54° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:54 PM-10.4300-123.1800-2.3,22 December 2026 - 09:54 PM,10.43,123.18,12.0,2.3,006  km N 37° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:51 PM-10.4300-123.1500-2.4,22 December 2026 - 09:51 PM,10.43,123.15,3.0,2.4,008  km N 58° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:48 PM-10.4300-123.1500-3.7,22 December 2026 - 09:48 PM,10.43,123.15,1.0,3.7,009  km N 53° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:45 PM-10.4200-123.1600-2.6,22 December 2026 - 09:45 PM,10.42,123.16,4.0,2.6,007  km N 58° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:37 PM-10.4200-123.1600-2.4,22 December 2026 - 09:37 PM,10.42,123.16,3.0,2.4,008  km N 58° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:35 PM-10.4300-123.1600-3.0,22 December 2026 - 09:35 PM,10.43,123.16,4.0,3.0,008  km N 82° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:30 PM-10.4400-123.1200-3.0,22 December 2026 - 09:30 PM,10.44,123.12,7.0,3.0,012  km N 59° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 09:24 PM-10.4200-123.1600-4.3,22 December 2026 - 09:24 PM,10.42,123.16,5.0,4.3,007  km N 58° W of City Of Canlaon (Negros Oriental),December,2026
+22 December 2026 - 08:45 PM-8.9900-123.4900-1.8,22 December 2026 - 08:45 PM,8.99,123.49,10.0,1.8,019  km S 02° W of San Juan (Siquijor),December,2026
+22 December 2026 - 07:34 PM-8.4400-126.4400-1.8,22 December 2026 - 07:34 PM,8.44,126.44,28.0,1.8,014  km N 52° E of Hinatuan (Surigao Del Sur),December,2026
+22 December 2026 - 07:29 PM-15.4500-119.8600-1.7,22 December 2026 - 07:29 PM,15.45,119.86,33.0,1.7,006  km N 69° W of Palauig (Zambales),December,2026
+22 December 2026 - 07:05 PM-10.0800-125.9200-1.6,22 December 2026 - 07:05 PM,10.08,125.92,31.0,1.6,015  km N 62° W of Santa Monica (Surigao Del Norte),December,2026
+22 December 2026 - 03:46 PM-13.5000-120.3700-2.0,22 December 2026 - 03:46 PM,13.5,120.37,23.0,2.0,013  km N 47° W of Paluan (Occidental Mindoro),December,2026
+22 December 2026 - 02:16 PM-12.5400-123.5700-3.2,22 December 2026 - 02:16 PM,12.54,123.57,8.0,3.2,011  km N 45° E of Baleno (Masbate),December,2026
+22 December 2026 - 01:50 PM-9.3000-122.6300-2.3,22 December 2026 - 01:50 PM,9.3,122.63,20.0,2.3,011  km S 02° W of Basay (Negros Oriental),December,2026
+22 December 2026 - 11:59 AM-9.5800-126.4100-2.8,22 December 2026 - 11:59 AM,9.58,126.41,16.0,2.8,036  km S 51° E of General Luna (Surigao Del Norte),December,2026
+22 December 2026 - 11:04 AM-11.1400-124.1400-3.6,22 December 2026 - 11:04 AM,11.14,124.14,9.0,3.6,021  km N 60° E of City Of Bogo (Cebu),December,2026
+22 December 2026 - 10:45 AM-9.1200-126.6300-1.8,22 December 2026 - 10:45 AM,9.12,126.63,14.0,1.8,042  km N 66° E of Bayabas (Surigao Del Sur),December,2026
 22 December 2026 - 08:38 AM-12.8000-122.8600-2.0,22 December 2026 - 08:38 AM,12.8,122.86,6.0,2.0,044  km S 75° W of Claveria (Masbate),December,2026
 22 December 2026 - 08:19 AM-5.8000-124.5800-2.0,22 December 2026 - 08:19 AM,5.8,124.58,5.0,2.0,021  km S 15° W of Kiamba (Sarangani),December,2026
-22 December 2026 - 08:15 AM-8.7800-126.1400-1.5,22 December 2026 - 08:15 AM,8.78,126.14,21.0,1.5,010  km N 66° W of San Agustin (Surigao Del Sur),December,2026
+22 December 2026 - 08:15 AM-8.6100-126.2600-1.6,22 December 2026 - 08:15 AM,8.61,126.26,31.0,1.6,015  km S 14° E of San Agustin (Surigao Del Sur),December,2026
 22 December 2026 - 08:02 AM-9.3400-126.6600-1.7,22 December 2026 - 08:02 AM,9.34,126.66,44.0,1.7,052  km N 82° E of Cortes (Surigao Del Sur),December,2026
 22 December 2026 - 07:24 AM-18.4000-120.5600-2.2,22 December 2026 - 07:24 AM,18.4,120.56,28.0,2.2,009  km N 39° W of Pasuquin (Ilocos Norte),December,2026
 22 December 2026 - 05:44 AM-5.6400-125.3000-2.2,22 December 2026 - 05:44 AM,5.64,125.3,22.0,2.2,022  km S 30° E of Glan (Sarangani),December,2026
 22 December 2026 - 04:51 AM-9.0000-126.4600-3.6,22 December 2026 - 04:51 AM,9.0,126.46,23.0,3.6,019  km N 80° E of Bayabas (Surigao Del Sur),December,2026
 22 December 2026 - 04:22 AM-18.0200-120.5800-2.1,22 December 2026 - 04:22 AM,18.02,120.58,24.0,2.1,004  km S 16° E of City Of Batac (Ilocos Norte),December,2026
-22 December 2026 - 04:07 AM-13.3000-125.7300-3.8,22 December 2026 - 04:07 AM,13.3,125.73,26.0,3.8,105  km N 29° E of Mapanas (Northern Samar),December,2026
+22 December 2026 - 04:07 AM-13.3000-125.7200-3.8,22 December 2026 - 04:07 AM,13.3,125.72,26.0,3.8,105  km N 29° E of Mapanas (Northern Samar),December,2026
 22 December 2026 - 03:02 AM-19.2000-120.8700-2.5,22 December 2026 - 03:02 AM,19.2,120.87,6.0,2.5,037  km N 74° W of Dalupiri Island (Calayan) (Cagayan),December,2026
 22 December 2026 - 03:02 AM-8.1900-125.5600-2.4,22 December 2026 - 03:02 AM,8.19,125.56,91.0,2.4,029  km S 70° W of La Paz (Agusan Del Sur),December,2026
 22 December 2026 - 02:59 AM-15.5000-120.0800-1.4,22 December 2026 - 02:59 AM,15.5,120.08,35.0,1.4,014  km S 76° E of Masinloc (Zambales),December,2026
 22 December 2026 - 02:57 AM-5.3400-125.2700-2.4,22 December 2026 - 02:57 AM,5.34,125.27,35.0,2.4,018  km S 63° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
-22 December 2026 - 01:26 AM-15.2600-120.2900-1.7,22 December 2026 - 01:26 AM,15.26,120.29,81.0,1.7,027  km N 66° E of Cabangan (Zambales),December,2026
+22 December 2026 - 01:26 AM-15.2400-120.3000-1.8,22 December 2026 - 01:26 AM,15.24,120.3,75.0,1.8,028  km S 89° W of Mabalacat City (Pampanga),December,2026
 22 December 2026 - 01:22 AM-5.3800-126.1000-2.6,22 December 2026 - 01:22 AM,5.38,126.1,16.0,2.6,070  km S 82° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 22 December 2026 - 01:19 AM-5.3700-125.5700-1.9,22 December 2026 - 01:19 AM,5.37,125.57,1.0,1.9,015  km S 42° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
-22 December 2026 - 12:44 AM-5.5900-127.3000-2.7,22 December 2026 - 12:44 AM,5.59,127.3,52.0,2.7,180  km S 49° E of Governor Generoso (Davao Oriental),December,2026
+22 December 2026 - 12:44 AM-5.6700-127.2900-2.9,22 December 2026 - 12:44 AM,5.67,127.29,66.0,2.9,173  km S 51° E of Governor Generoso (Davao Oriental),December,2026
 21 December 2026 - 11:48 PM-5.4000-125.3300-1.8,21 December 2026 - 11:48 PM,5.4,125.33,32.0,1.8,011  km S 83° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),December,2026
-21 December 2026 - 11:16 PM-12.9800-119.3300-1.8,21 December 2026 - 11:16 PM,12.98,119.33,70.0,1.8,114  km N 35° W of Busuanga (Palawan),December,2026
-21 December 2026 - 10:36 PM-8.6400-122.1400-2.6,21 December 2026 - 10:36 PM,8.64,122.14,15.0,2.6,077  km N 34° W of Labason (Zamboanga Del Norte),December,2026
+21 December 2026 - 11:16 PM-12.9200-119.4800-2.0,21 December 2026 - 11:16 PM,12.92,119.48,32.0,2.0,100  km N 30° W of Busuanga (Palawan),December,2026
+21 December 2026 - 10:36 PM-8.8100-122.1300-2.8,21 December 2026 - 10:36 PM,8.81,122.13,32.0,2.8,093  km N 28° W of Labason (Zamboanga Del Norte),December,2026
 21 December 2026 - 10:36 PM-9.7600-126.1300-1.7,21 December 2026 - 10:36 PM,9.76,126.13,28.0,1.7,004  km S 53° W of General Luna (Surigao Del Norte),December,2026
 21 December 2026 - 10:14 PM-5.6500-125.3700-2.7,21 December 2026 - 10:14 PM,5.65,125.37,18.0,2.7,022  km N 30° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),December,2026
 21 December 2026 - 10:00 PM-7.2000-125.8600-1.5,21 December 2026 - 10:00 PM,7.2,125.86,25.0,1.5,009  km N 31° W of Pantukan (Davao De Oro),December,2026
 21 December 2026 - 08:58 PM-9.8500-126.2200-1.4,21 December 2026 - 08:58 PM,9.85,126.22,33.0,1.4,010  km N 47° E of General Luna (Surigao Del Norte),December,2026
 21 December 2026 - 08:56 PM-10.0700-125.5700-1.4,21 December 2026 - 08:56 PM,10.07,125.57,14.0,1.4,003  km N 80° W of Basilisa (Dinagat Islands),December,2026
-21 December 2026 - 08:32 PM-11.7800-125.2800-1.5,21 December 2026 - 08:32 PM,11.78,125.28,36.0,1.5,019  km N 80° W of San Julian (Eastern Samar),December,2026
+21 December 2026 - 08:32 PM-11.8400-125.3400-1.7,21 December 2026 - 08:32 PM,11.84,125.34,28.0,1.7,016  km N 52° W of San Julian (Eastern Samar),December,2026
 21 December 2026 - 06:53 PM-9.2200-126.2100-1.4,21 December 2026 - 06:53 PM,9.22,126.21,23.0,1.4,007  km S 27° E of Cortes (Surigao Del Sur),December,2026
 21 December 2026 - 05:58 PM-5.5600-126.0500-1.9,21 December 2026 - 05:58 PM,5.56,126.05,59.0,1.9,060  km S 49° E of Jose Abad Santos (Davao Occidental),December,2026
 21 December 2026 - 05:34 PM-9.6300-126.1400-1.7,21 December 2026 - 05:34 PM,9.63,126.14,35.0,1.7,017  km S 33° E of Dapa (Surigao Del Norte),December,2026
