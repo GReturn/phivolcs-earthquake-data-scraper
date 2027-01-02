@@ -120447,56 +120447,107 @@
 01 November 2026 - 12:16 AM-11.2700-124.5700-2.3,01 November 2026 - 12:16 AM,11.27,124.57,2.0,2.3,009  km S 71° W of Capoocan (Leyte),November,2026
 01 November 2026 - 12:16 AM-5.9800-125.3900-1.8,01 November 2026 - 12:16 AM,5.98,125.39,24.0,1.8,011  km N 87° E of Malapatan (Sarangani),November,2026
 01 November 2026 - 12:05 AM-15.3400-122.1400-1.9,01 November 2026 - 12:05 AM,15.34,122.14,25.0,1.9,056  km N 38° E of Panukulan (Quezon),November,2026
-31 December 2026 - 06:50 PM-9.5200-126.1500-2.1,31 December 2026 - 06:50 PM,9.52,126.15,30.0,2.1,023  km S 61° E of Socorro (Surigao Del Norte),January,2027
-01 January 2027 - 03:55 PM-12.1400-124.5100-2.1,01 January 2027 - 03:55 PM,12.14,124.51,29.0,2.1,012  km N 49° W of City Of Calbayog (Samar),January,2027
-01 January 2027 - 03:45 PM-9.7500-126.2600-1.3,01 January 2027 - 03:45 PM,9.75,126.26,32.0,1.3,012  km S 73° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 03:27 PM-13.2100-123.9900-1.8,01 January 2027 - 03:27 PM,13.21,123.99,18.0,1.8,015  km N 82° W of Rapu-rapu (Albay),January,2027
+02 January 2027 - 02:54 PM-8.6600-126.1600-1.5,02 January 2027 - 02:54 PM,8.66,126.16,29.0,1.5,008  km N 67° E of Lianga (Surigao Del Sur),January,2027
+02 January 2027 - 02:46 PM-18.5700-121.0100-1.3,02 January 2027 - 02:46 PM,18.57,121.01,33.0,1.3,002  km N 83° E of Santa Praxedes (Cagayan),January,2027
+02 January 2027 - 02:29 PM-7.8700-126.7200-1.8,02 January 2027 - 02:29 PM,7.87,126.72,18.0,1.8,030  km N 72° E of Cateel (Davao Oriental),January,2027
+02 January 2027 - 01:56 PM-17.0600-120.6300-1.3,02 January 2027 - 01:56 PM,17.06,120.63,11.0,1.3,003  km S 51° E of Sigay (Ilocos Sur),January,2027
+02 January 2027 - 01:49 PM-6.1700-124.4300-1.8,02 January 2027 - 01:49 PM,6.17,124.43,33.0,1.8,014  km N 32° W of Maitum (Sarangani),January,2027
+02 January 2027 - 01:36 PM-8.9600-123.2500-2.5,02 January 2027 - 01:36 PM,8.96,123.25,10.0,2.5,016  km S 18° E of Zamboanguita (Negros Oriental),January,2027
+02 January 2027 - 12:48 PM-11.1700-124.0200-1.8,02 January 2027 - 12:48 PM,11.17,124.02,17.0,1.8,014  km N 20° E of City Of Bogo (Cebu),January,2027
+02 January 2027 - 11:27 AM-10.3300-125.7900-2.1,02 January 2027 - 11:27 AM,10.33,125.79,23.0,2.1,023  km S 82° E of Loreto (Dinagat Islands),January,2027
+02 January 2027 - 10:39 AM-7.8000-126.9200-2.5,02 January 2027 - 10:39 AM,7.8,126.92,12.0,2.5,046  km N 58° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 10:18 AM-7.7900-126.9200-3.1,02 January 2027 - 10:18 AM,7.79,126.92,14.0,3.1,046  km N 58° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 10:11 AM-15.0800-119.7100-2.5,02 January 2027 - 10:11 AM,15.08,119.71,7.0,2.5,038  km S 76° W of Cabangan (Zambales),January,2027
+02 January 2027 - 09:21 AM-7.7300-124.7500-1.9,02 January 2027 - 09:21 AM,7.73,124.75,29.0,1.9,001  km S 34° E of Kalilangan (Bukidnon),January,2027
+02 January 2027 - 09:17 AM-5.4000-125.2300-3.1,02 January 2027 - 09:17 AM,5.4,125.23,34.0,3.1,022  km S 86° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),January,2027
+02 January 2027 - 08:48 AM-7.4300-127.7400-2.7,02 January 2027 - 08:48 AM,7.43,127.74,17.0,2.7,132  km S 83° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 08:37 AM-18.6500-120.7900-1.5,02 January 2027 - 08:37 AM,18.65,120.79,6.0,1.5,010  km N 01° E of Pagudpud (Ilocos Norte),January,2027
+02 January 2027 - 08:19 AM-7.7100-127.2600-3.6,02 January 2027 - 08:19 AM,7.71,127.26,10.0,3.6,079  km N 79° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 08:11 AM-7.7400-127.0500-2.4,02 January 2027 - 08:11 AM,7.74,127.05,18.0,2.4,057  km N 72° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 07:01 AM-15.5200-121.2600-2.0,02 January 2027 - 07:01 AM,15.52,121.26,4.0,2.0,011  km N 51° W of Gabaldon (Nueva Ecija),January,2027
+02 January 2027 - 07:01 AM-7.5900-126.8600-4.9,02 January 2027 - 07:01 AM,7.59,126.86,6.0,4.9,033  km N 87° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 06:44 AM-8.0200-125.3700-1.5,02 January 2027 - 06:44 AM,8.02,125.37,20.0,1.5,010  km S 49° E of Cabanglasan (Bukidnon),January,2027
+02 January 2027 - 06:40 AM-9.3900-125.9900-1.5,02 January 2027 - 06:40 AM,9.39,125.99,30.0,1.5,005  km N 67° E of Carrascal (Surigao Del Sur),January,2027
+02 January 2027 - 05:41 AM-7.6200-126.6000-1.8,02 January 2027 - 05:41 AM,7.62,126.6,30.0,1.8,007  km N 46° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 05:36 AM-7.3400-126.6500-1.7,02 January 2027 - 05:36 AM,7.34,126.65,20.0,1.7,010  km N 84° E of Caraga (Davao Oriental),January,2027
+02 January 2027 - 05:32 AM-7.5800-124.7900-1.8,02 January 2027 - 05:32 AM,7.58,124.79,34.0,1.8,009  km S 47° E of Wao (Lanao Del Sur),January,2027
+02 January 2027 - 05:06 AM-5.5000-125.9500-2.2,02 January 2027 - 05:06 AM,5.5,125.95,121.0,2.2,057  km S 37° E of Jose Abad Santos (Davao Occidental),January,2027
+02 January 2027 - 03:19 AM-10.3900-123.1900-1.7,02 January 2027 - 03:19 AM,10.39,123.19,5.0,1.7,002  km N 77° W of City Of Canlaon (Negros Oriental),January,2027
+02 January 2027 - 03:19 AM-10.4000-123.2200-1.8,02 January 2027 - 03:19 AM,10.4,123.22,4.0,1.8,001  km N 05° W of City Of Canlaon (Negros Oriental),January,2027
+02 January 2027 - 02:19 AM-7.2800-126.1100-1.7,02 January 2027 - 02:19 AM,7.28,126.11,27.0,1.7,005  km S 24° W of Maragusan (Davao De Oro),January,2027
+02 January 2027 - 02:03 AM-7.4000-124.5000-2.1,02 January 2027 - 02:03 AM,7.4,124.5,28.0,2.1,007  km N 74° W of Alamada (Cotabato),January,2027
+02 January 2027 - 12:35 AM-10.4500-125.1200-1.8,02 January 2027 - 12:35 AM,10.45,125.12,33.0,1.8,010  km N 55° W of Hinunangan (Southern Leyte),January,2027
+02 January 2027 - 12:31 AM-5.7800-125.4600-1.8,02 January 2027 - 12:31 AM,5.78,125.46,18.0,1.8,025  km S 53° W of Jose Abad Santos (Davao Occidental),January,2027
+02 January 2027 - 12:18 AM-9.4600-125.4800-2.3,02 January 2027 - 12:18 AM,9.46,125.48,29.0,2.3,010  km S 86° W of Alegria (Surigao Del Norte),January,2027
+02 January 2027 - 12:12 AM-13.7100-120.6200-1.9,02 January 2027 - 12:12 AM,13.71,120.62,89.0,1.9,014  km S 07° W of Calatagan (Batangas),January,2027
+01 January 2027 - 11:56 PM-15.1100-119.3300-1.9,01 January 2027 - 11:56 PM,15.11,119.33,6.0,1.9,072  km S 60° W of Palauig (Zambales),January,2027
+01 January 2027 - 11:09 PM-9.0700-126.1700-1.8,01 January 2027 - 11:09 PM,9.07,126.17,41.0,1.8,000  km West of City Of Tandag (Surigao Del Sur),January,2027
+01 January 2027 - 10:47 PM-12.6600-123.5700-2.5,01 January 2027 - 10:47 PM,12.66,123.57,18.0,2.5,010  km N 79° W of Monreal (Masbate),January,2027
+01 January 2027 - 10:45 PM-12.8500-122.9700-1.4,01 January 2027 - 10:45 PM,12.85,122.97,6.0,1.4,030  km S 02° W of San Pascual (Masbate),January,2027
+01 January 2027 - 10:18 PM-9.2600-123.1900-2.1,01 January 2027 - 10:18 PM,9.26,123.19,7.0,2.1,006  km S 69° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 09:48 PM-11.3600-124.6100-1.9,01 January 2027 - 09:48 PM,11.36,124.61,25.0,1.9,008  km N 26° W of Capoocan (Leyte),January,2027
+01 January 2027 - 09:17 PM-15.5800-119.9900-1.6,01 January 2027 - 09:17 PM,15.58,119.99,36.0,1.6,007  km N 29° E of Masinloc (Zambales),January,2027
+01 January 2027 - 09:15 PM-9.2500-123.1100-2.0,01 January 2027 - 09:15 PM,9.25,123.11,9.0,2.0,015  km S 75° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 09:12 PM-9.2800-123.1800-3.4,01 January 2027 - 09:12 PM,9.28,123.18,2.0,3.4,007  km S 88° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 09:11 PM-9.2700-123.1600-1.7,01 January 2027 - 09:11 PM,9.27,123.16,10.0,1.7,010  km S 80° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 07:57 PM-13.2800-120.1400-2.1,01 January 2027 - 07:57 PM,13.28,120.14,4.0,2.1,038  km S 67° W of Paluan (Occidental Mindoro),January,2027
+01 January 2027 - 07:52 PM-9.8700-126.1100-1.6,01 January 2027 - 07:52 PM,9.87,126.11,28.0,1.6,001  km N 32° E of Pilar (Surigao Del Norte),January,2027
+01 January 2027 - 07:43 PM-8.9600-126.5100-2.0,01 January 2027 - 07:43 PM,8.96,126.51,27.0,2.0,023  km N 78° E of Cagwait (Surigao Del Sur),January,2027
+01 January 2027 - 07:36 PM-13.7500-120.6400-1.8,01 January 2027 - 07:36 PM,13.75,120.64,101.0,1.8,010  km S 06° E of Calatagan (Batangas),January,2027
+01 January 2027 - 06:17 PM-10.4200-123.1900-3.0,01 January 2027 - 06:17 PM,10.42,123.19,6.0,3.0,005  km N 30° W of City Of Canlaon (Negros Oriental),January,2027
+01 January 2027 - 06:09 PM-12.7900-123.0900-1.9,01 January 2027 - 06:09 PM,12.79,123.09,5.0,1.9,021  km S 53° W of Claveria (Masbate),January,2027
+01 January 2027 - 05:45 PM-5.5300-126.1400-2.4,01 January 2027 - 05:45 PM,5.53,126.14,72.0,2.4,069  km S 52° E of Jose Abad Santos (Davao Occidental),January,2027
+01 January 2027 - 05:34 PM-9.6200-126.1400-1.9,01 January 2027 - 05:34 PM,9.62,126.14,34.0,1.9,018  km S 31° E of Dapa (Surigao Del Norte),January,2027
+01 January 2027 - 05:13 PM-9.6400-126.1200-1.6,01 January 2027 - 05:13 PM,9.64,126.12,34.0,1.6,015  km S 30° E of Dapa (Surigao Del Norte),January,2027
+01 January 2027 - 03:55 PM-12.1600-124.5200-2.1,01 January 2027 - 03:55 PM,12.16,124.52,12.0,2.1,013  km N 38° W of City Of Calbayog (Samar),January,2027
+01 January 2027 - 03:45 PM-9.6800-126.1200-1.3,01 January 2027 - 03:45 PM,9.68,126.12,33.0,1.3,011  km S 41° E of Dapa (Surigao Del Norte),January,2027
+01 January 2027 - 03:27 PM-13.4900-123.8900-1.7,01 January 2027 - 03:27 PM,13.49,123.89,45.0,1.7,023  km N 50° E of City Of Tabaco (Albay),January,2027
 01 January 2027 - 03:24 PM-7.3500-126.6700-1.7,01 January 2027 - 03:24 PM,7.35,126.67,18.0,1.7,012  km N 78° E of Caraga (Davao Oriental),January,2027
-01 January 2027 - 01:37 PM-9.6000-126.1300-2.0,01 January 2027 - 01:37 PM,9.6,126.13,18.0,2.0,019  km S 85° E of Socorro (Surigao Del Norte),January,2027
-01 January 2027 - 12:11 PM-14.8500-121.4800-1.5,01 January 2027 - 12:11 PM,14.85,121.48,3.0,1.5,018  km N 56° W of General Nakar (Quezon),January,2027
-01 January 2027 - 12:04 PM-5.5800-125.2100-1.7,01 January 2027 - 12:04 PM,5.58,125.21,1.0,1.7,026  km S 01° E of Glan (Sarangani),January,2027
-01 January 2027 - 11:52 AM-6.3600-124.7900-1.4,01 January 2027 - 11:52 AM,6.36,124.79,12.0,1.4,005  km S 76° E of Surallah (South Cotabato),January,2027
-01 January 2027 - 11:36 AM-9.5100-126.5000-1.6,01 January 2027 - 11:36 AM,9.51,126.5,33.0,1.6,042  km N 52° E of Cortes (Surigao Del Sur),January,2027
-01 January 2027 - 11:36 AM-13.7200-120.5700-2.0,01 January 2027 - 11:36 AM,13.72,120.57,30.0,2.0,014  km S 27° W of Calatagan (Batangas),January,2027
-01 January 2027 - 11:18 AM-8.6800-124.8400-2.5,01 January 2027 - 11:18 AM,8.68,124.84,23.0,2.5,010  km S 47° E of Balingasag (Misamis Oriental),January,2027
-01 January 2027 - 10:05 AM-8.5400-124.8400-2.3,01 January 2027 - 10:05 AM,8.54,124.84,23.0,2.3,005  km N 77° W of Malitbog (Bukidnon),January,2027
-01 January 2027 - 09:53 AM-8.7100-124.8500-2.8,01 January 2027 - 09:53 AM,8.71,124.85,9.0,2.8,009  km S 64° E of Balingasag (Misamis Oriental),January,2027
+01 January 2027 - 01:37 PM-9.5900-126.1500-2.0,01 January 2027 - 01:37 PM,9.59,126.15,6.0,2.0,020  km S 80° E of Socorro (Surigao Del Norte),January,2027
+01 January 2027 - 12:11 PM-14.8600-121.5300-1.4,01 January 2027 - 12:11 PM,14.86,121.53,21.0,1.4,015  km N 41° W of General Nakar (Quezon),January,2027
+01 January 2027 - 12:04 PM-5.7800-125.3300-2.2,01 January 2027 - 12:04 PM,5.78,125.33,23.0,2.2,015  km S 71° E of Glan (Sarangani),January,2027
+01 January 2027 - 11:51 AM-5.8900-124.4500-1.8,01 January 2027 - 11:51 AM,5.89,124.45,45.0,1.8,020  km S 15° W of Maitum (Sarangani),January,2027
+01 January 2027 - 11:36 AM-9.5200-126.3400-1.9,01 January 2027 - 11:36 AM,9.52,126.34,22.0,1.9,032  km N 31° E of Cortes (Surigao Del Sur),January,2027
+01 January 2027 - 11:36 AM-13.7500-120.4300-2.0,01 January 2027 - 11:36 AM,13.75,120.43,64.0,2.0,020  km N 79° E of Looc (Occidental Mindoro),January,2027
+01 January 2027 - 11:18 AM-8.6100-124.7900-2.3,01 January 2027 - 11:18 AM,8.61,124.79,8.0,2.3,004  km N 39° E of Villanueva (Misamis Oriental),January,2027
+01 January 2027 - 10:05 AM-8.6900-124.8200-2.6,01 January 2027 - 10:05 AM,8.69,124.82,2.0,2.6,008  km S 37° E of Balingasag (Misamis Oriental),January,2027
+01 January 2027 - 09:53 AM-8.6800-124.8300-2.9,01 January 2027 - 09:53 AM,8.68,124.83,29.0,2.9,008  km N 67° E of Jasaan (Misamis Oriental),January,2027
 01 January 2027 - 09:41 AM-17.1700-121.9700-1.4,01 January 2027 - 09:41 AM,17.17,121.97,30.0,1.4,007  km N 77° E of Quirino (Isabela),January,2027
 01 January 2027 - 08:45 AM-9.6300-126.1700-1.4,01 January 2027 - 08:45 AM,9.63,126.17,43.0,1.4,017  km S 06° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 08:33 AM-7.5000-123.3300-1.9,01 January 2027 - 08:33 AM,7.5,123.33,33.0,1.9,001  km N 81° W of Dimataling (Zamboanga Del Sur),January,2027
-01 January 2027 - 08:25 AM-12.8600-122.5100-2.0,01 January 2027 - 08:25 AM,12.86,122.51,33.0,2.0,041  km N 01° W of Magdiwang (Romblon),January,2027
+01 January 2027 - 08:33 AM-7.4800-123.5800-1.8,01 January 2027 - 08:33 AM,7.48,123.58,17.0,1.8,019  km N 84° E of Tabina (Zamboanga Del Sur),January,2027
+01 January 2027 - 08:25 AM-12.8700-122.5200-2.1,01 January 2027 - 08:25 AM,12.87,122.52,30.0,2.1,042  km N 01° E of Magdiwang (Romblon),January,2027
 01 January 2027 - 07:59 AM-5.5100-125.2800-2.3,01 January 2027 - 07:59 AM,5.51,125.28,9.0,2.3,019  km N 57° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),January,2027
-01 January 2027 - 07:51 AM-9.6000-126.2700-1.9,01 January 2027 - 07:51 AM,9.6,126.27,30.0,1.9,024  km S 32° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 07:30 AM-7.2500-126.7200-2.0,01 January 2027 - 07:30 AM,7.25,126.72,27.0,2.0,021  km N 77° E of Manay (Davao Oriental),January,2027
-01 January 2027 - 07:28 AM-7.7200-127.1200-2.8,01 January 2027 - 07:28 AM,7.72,127.12,23.0,2.8,064  km N 76° E of Baganga (Davao Oriental),January,2027
+01 January 2027 - 07:51 AM-9.5000-126.1900-2.0,01 January 2027 - 07:51 AM,9.5,126.19,32.0,2.0,024  km N 01° E of Cortes (Surigao Del Sur),January,2027
+01 January 2027 - 07:30 AM-7.2300-126.7700-2.6,01 January 2027 - 07:30 AM,7.23,126.77,30.0,2.6,025  km S 64° E of Caraga (Davao Oriental),January,2027
+01 January 2027 - 07:28 AM-7.8100-127.1600-2.7,01 January 2027 - 07:28 AM,7.81,127.16,12.0,2.7,070  km N 69° E of Baganga (Davao Oriental),January,2027
 01 January 2027 - 07:13 AM-9.2400-126.1900-2.0,01 January 2027 - 07:13 AM,9.24,126.19,29.0,2.0,004  km S 09° W of Cortes (Surigao Del Sur),January,2027
-01 January 2027 - 07:00 AM-7.7400-127.1100-2.5,01 January 2027 - 07:00 AM,7.74,127.11,23.0,2.5,063  km N 73° E of Baganga (Davao Oriental),January,2027
+01 January 2027 - 07:00 AM-7.6000-127.5100-3.0,01 January 2027 - 07:00 AM,7.6,127.51,3.0,3.0,105  km N 89° E of Baganga (Davao Oriental),January,2027
 01 January 2027 - 06:52 AM-18.2400-120.0500-3.1,01 January 2027 - 06:52 AM,18.24,120.05,123.0,3.1,052  km N 62° W of Currimao (Ilocos Norte),January,2027
-01 January 2027 - 06:10 AM-15.5800-120.0300-1.6,01 January 2027 - 06:10 AM,15.58,120.03,59.0,1.6,009  km N 57° E of Masinloc (Zambales),January,2027
-01 January 2027 - 06:05 AM-12.8700-123.0500-2.1,01 January 2027 - 06:05 AM,12.87,123.05,8.0,2.1,021  km S 81° W of Claveria (Masbate),January,2027
-01 January 2027 - 04:58 AM-15.3700-119.4100-2.7,01 January 2027 - 04:58 AM,15.37,119.41,13.0,2.7,061  km N 85° W of Iba (Zambales),January,2027
-01 January 2027 - 04:54 AM-10.9500-123.9500-2.8,01 January 2027 - 04:54 AM,10.95,123.95,8.0,2.8,011  km S 16° W of City Of Bogo (Cebu),January,2027
-01 January 2027 - 04:32 AM-11.1200-124.1700-1.8,01 January 2027 - 04:32 AM,11.12,124.17,5.0,1.8,023  km N 70° E of City Of Bogo (Cebu),January,2027
-01 January 2027 - 02:49 AM-18.9700-120.3800-2.8,01 January 2027 - 02:49 AM,18.97,120.38,30.0,2.8,058  km N 29° W of Burgos (Ilocos Norte),January,2027
-01 January 2027 - 02:18 AM-5.8900-124.4600-2.0,01 January 2027 - 02:18 AM,5.89,124.46,19.0,2.0,022  km S 59° W of Kiamba (Sarangani),January,2027
-01 January 2027 - 02:10 AM-9.1300-126.3000-1.4,01 January 2027 - 02:10 AM,9.13,126.3,32.0,1.4,014  km N 32° E of Tago (Surigao Del Sur),January,2027
-01 January 2027 - 02:10 AM-18.5800-121.4600-2.1,01 January 2027 - 02:10 AM,18.58,121.46,74.0,2.1,015  km N 02° E of Abulug (Cagayan),January,2027
+01 January 2027 - 06:10 AM-15.6000-120.0200-1.5,01 January 2027 - 06:10 AM,15.6,120.02,57.0,1.5,010  km S 74° E of Candelaria (Zambales),January,2027
+01 January 2027 - 06:05 AM-12.8500-123.2000-2.2,01 January 2027 - 06:05 AM,12.85,123.2,26.0,2.2,007  km S 44° W of Claveria (Masbate),January,2027
+01 January 2027 - 04:58 AM-15.3700-119.3300-2.7,01 January 2027 - 04:58 AM,15.37,119.33,15.0,2.7,063  km S 83° W of Palauig (Zambales),January,2027
+01 January 2027 - 04:54 AM-10.8900-123.9200-2.7,01 January 2027 - 04:54 AM,10.89,123.92,2.0,2.7,018  km S 20° W of City Of Bogo (Cebu),January,2027
+01 January 2027 - 04:32 AM-11.1200-124.1300-2.0,01 January 2027 - 04:32 AM,11.12,124.13,6.0,2.0,018  km N 63° E of City Of Bogo (Cebu),January,2027
+01 January 2027 - 02:49 AM-18.7100-120.3900-2.6,01 January 2027 - 02:49 AM,18.71,120.39,22.0,2.6,034  km N 50° W of Burgos (Ilocos Norte),January,2027
+01 January 2027 - 02:18 AM-5.9600-124.2200-1.9,01 January 2027 - 02:18 AM,5.96,124.22,22.0,1.9,028  km S 07° E of Palimbang (Sultan Kudarat),January,2027
+01 January 2027 - 02:10 AM-9.2100-126.2800-1.5,01 January 2027 - 02:10 AM,9.21,126.28,26.0,1.5,012  km S 53° E of Cortes (Surigao Del Sur),January,2027
+01 January 2027 - 02:10 AM-18.7600-121.1100-1.9,01 January 2027 - 02:10 AM,18.76,121.11,30.0,1.9,017  km N 08° E of Claveria (Cagayan),January,2027
 01 January 2027 - 02:01 AM-9.6200-126.3100-1.5,01 January 2027 - 02:01 AM,9.62,126.31,33.0,1.5,024  km S 43° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 01:52 AM-17.4000-120.7700-1.8,01 January 2027 - 01:52 AM,17.4,120.77,33.0,1.8,006  km N 69° W of Boliney (Abra),January,2027
-01 January 2027 - 01:33 AM-16.4600-121.0500-2.4,01 January 2027 - 01:33 AM,16.46,121.05,33.0,2.4,009  km S 17° E of Ambaguio (Nueva Vizcaya),January,2027
+01 January 2027 - 01:52 AM-17.4600-120.8100-1.8,01 January 2027 - 01:52 AM,17.46,120.81,40.0,1.8,005  km N 72° W of Bucloc (Abra),January,2027
+01 January 2027 - 01:33 AM-16.5200-120.9800-2.1,01 January 2027 - 01:33 AM,16.52,120.98,18.0,2.1,005  km S 81° W of Ambaguio (Nueva Vizcaya),January,2027
 01 January 2027 - 12:39 AM-9.3200-126.3300-1.4,01 January 2027 - 12:39 AM,9.32,126.33,35.0,1.4,016  km N 73° E of Cortes (Surigao Del Sur),January,2027
-01 January 2027 - 12:03 AM-8.9000-122.6900-2.4,01 January 2027 - 12:03 AM,8.9,122.69,16.0,2.4,042  km S 65° W of Siaton (Negros Oriental),January,2027
+01 January 2027 - 12:03 AM-8.9200-122.7200-2.5,01 January 2027 - 12:03 AM,8.92,122.72,2.0,2.5,037  km S 66° W of Siaton (Negros Oriental),January,2027
 31 December 2026 - 11:34 PM-8.6500-126.5300-1.8,31 December 2026 - 11:34 PM,8.65,126.53,23.0,1.8,030  km S 58° E of Marihatag (Surigao Del Sur),January,2027
-31 December 2026 - 11:19 PM-20.7700-122.2500-2.6,31 December 2026 - 11:19 PM,20.77,122.25,147.0,2.6,043  km S 88° E of Itbayat (Batanes),January,2027
-31 December 2026 - 10:44 PM-18.3100-121.5200-1.7,31 December 2026 - 10:44 PM,18.31,121.52,35.0,1.7,009  km N 71° E of Santa Marcela (Apayao),January,2027
-31 December 2026 - 10:43 PM-17.6200-122.6300-3.5,31 December 2026 - 10:43 PM,17.62,122.63,40.0,3.5,048  km N 48° E of Divilacan (Isabela),January,2027
-31 December 2026 - 10:33 PM-6.9900-126.7600-2.1,31 December 2026 - 10:33 PM,6.99,126.76,158.0,2.1,034  km S 45° E of Manay (Davao Oriental),January,2027
-31 December 2026 - 09:53 PM-11.1400-126.4600-4.0,31 December 2026 - 09:53 PM,11.14,126.46,7.0,4.0,082  km N 82° E of Guiuan (Eastern Samar),January,2027
-31 December 2026 - 09:50 PM-16.1300-120.0700-2.3,31 December 2026 - 09:50 PM,16.13,120.07,11.0,2.3,008  km N 24° W of Sual (Pangasinan),January,2027
-31 December 2026 - 09:22 PM-11.1400-126.4500-4.3,31 December 2026 - 09:22 PM,11.14,126.45,3.0,4.3,081  km N 87° E of Mercedes (Eastern Samar),January,2027
-31 December 2026 - 09:00 PM-11.1700-126.7200-3.5,31 December 2026 - 09:00 PM,11.17,126.72,32.0,3.5,110  km N 82° E of Guiuan (Eastern Samar),January,2027
-31 December 2026 - 06:50 PM-9.4900-126.1700-1.8,31 December 2026 - 06:50 PM,9.49,126.17,34.0,1.8,024  km N 07° W of Cortes (Surigao Del Sur),January,2027
-31 December 2026 - 06:39 PM-5.4800-124.9100-3.6,31 December 2026 - 06:39 PM,5.48,124.91,34.0,3.6,044  km S 13° W of Maasim (Sarangani),January,2027
+31 December 2026 - 11:19 PM-20.8300-122.5400-3.4,31 December 2026 - 11:19 PM,20.83,122.54,122.0,3.4,073  km N 55° E of Basco (Batanes),January,2027
+31 December 2026 - 10:44 PM-18.3300-121.0800-1.8,31 December 2026 - 10:44 PM,18.33,121.08,23.0,1.8,009  km N 24° E of Calanasan (Apayao),January,2027
+31 December 2026 - 10:43 PM-17.6100-122.6300-3.5,31 December 2026 - 10:43 PM,17.61,122.63,33.0,3.5,047  km N 49° E of Divilacan (Isabela),January,2027
+31 December 2026 - 10:33 PM-6.9900-126.5500-2.0,31 December 2026 - 10:33 PM,6.99,126.55,187.0,2.0,013  km S 62° E of Tarragona (Davao Oriental),January,2027
+31 December 2026 - 09:53 PM-11.1400-126.4600-4.2,31 December 2026 - 09:53 PM,11.14,126.46,15.0,4.2,081  km N 82° E of Guiuan (Eastern Samar),January,2027
+31 December 2026 - 09:50 PM-16.1900-120.1000-2.3,31 December 2026 - 09:50 PM,16.19,120.1,3.0,2.3,014  km N 01° E of Sual (Pangasinan),January,2027
+31 December 2026 - 09:22 PM-11.1500-126.4400-4.3,31 December 2026 - 09:22 PM,11.15,126.44,21.0,4.3,079  km N 81° E of Guiuan (Eastern Samar),January,2027
+31 December 2026 - 09:00 PM-11.1800-126.4000-3.5,31 December 2026 - 09:00 PM,11.18,126.4,16.0,3.5,075  km N 78° E of Guiuan (Eastern Samar),January,2027
+31 December 2026 - 06:50 PM-9.5200-126.1500-2.1,31 December 2026 - 06:50 PM,9.52,126.15,30.0,2.1,023  km S 61° E of Socorro (Surigao Del Norte),January,2027
+31 December 2026 - 06:39 PM-5.4500-124.8800-3.6,31 December 2026 - 06:39 PM,5.45,124.88,21.0,3.6,047  km S 16° W of Maasim (Sarangani),January,2027
 31 December 2026 - 06:34 PM-13.6100-119.9100-2.0,31 December 2026 - 06:34 PM,13.61,119.91,28.0,2.0,036  km S 41° W of Lubang (Occidental Mindoro),January,2027
 31 December 2026 - 05:43 PM-12.8500-122.9000-1.9,31 December 2026 - 05:43 PM,12.85,122.9,2.0,1.9,032  km S 15° W of San Pascual (Masbate),January,2027
 31 December 2026 - 05:09 PM-12.5700-123.5500-1.8,31 December 2026 - 05:09 PM,12.57,123.55,3.0,1.8,015  km S 58° W of Monreal (Masbate),January,2027
@@ -122171,56 +122222,107 @@
 01 December 2026 - 01:42 AM-7.5400-125.8100-2.5,01 December 2026 - 01:42 AM,7.54,125.81,5.0,2.5,006  km S 20° W of New Corella (Davao Del Norte),January,2027
 01 December 2026 - 01:36 AM-12.4400-124.7700-1.8,01 December 2026 - 01:36 AM,12.44,124.77,30.0,1.8,009  km S 14° E of Mondragon (Northern Samar),January,2027
 01 December 2026 - 01:24 AM-7.6200-125.7700-2.3,01 December 2026 - 01:24 AM,7.62,125.77,17.0,2.3,008  km N 59° E of Kapalong (Davao Del Norte),January,2027
-31 December 2026 - 06:50 PM-9.5200-126.1500-2.1,31 December 2026 - 06:50 PM,9.52,126.15,30.0,2.1,023  km S 61° E of Socorro (Surigao Del Norte),January,2027
-01 January 2027 - 03:55 PM-12.1400-124.5100-2.1,01 January 2027 - 03:55 PM,12.14,124.51,29.0,2.1,012  km N 49° W of City Of Calbayog (Samar),January,2027
-01 January 2027 - 03:45 PM-9.7500-126.2600-1.3,01 January 2027 - 03:45 PM,9.75,126.26,32.0,1.3,012  km S 73° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 03:27 PM-13.2100-123.9900-1.8,01 January 2027 - 03:27 PM,13.21,123.99,18.0,1.8,015  km N 82° W of Rapu-rapu (Albay),January,2027
+02 January 2027 - 02:54 PM-8.6600-126.1600-1.5,02 January 2027 - 02:54 PM,8.66,126.16,29.0,1.5,008  km N 67° E of Lianga (Surigao Del Sur),January,2027
+02 January 2027 - 02:46 PM-18.5700-121.0100-1.3,02 January 2027 - 02:46 PM,18.57,121.01,33.0,1.3,002  km N 83° E of Santa Praxedes (Cagayan),January,2027
+02 January 2027 - 02:29 PM-7.8700-126.7200-1.8,02 January 2027 - 02:29 PM,7.87,126.72,18.0,1.8,030  km N 72° E of Cateel (Davao Oriental),January,2027
+02 January 2027 - 01:56 PM-17.0600-120.6300-1.3,02 January 2027 - 01:56 PM,17.06,120.63,11.0,1.3,003  km S 51° E of Sigay (Ilocos Sur),January,2027
+02 January 2027 - 01:49 PM-6.1700-124.4300-1.8,02 January 2027 - 01:49 PM,6.17,124.43,33.0,1.8,014  km N 32° W of Maitum (Sarangani),January,2027
+02 January 2027 - 01:36 PM-8.9600-123.2500-2.5,02 January 2027 - 01:36 PM,8.96,123.25,10.0,2.5,016  km S 18° E of Zamboanguita (Negros Oriental),January,2027
+02 January 2027 - 12:48 PM-11.1700-124.0200-1.8,02 January 2027 - 12:48 PM,11.17,124.02,17.0,1.8,014  km N 20° E of City Of Bogo (Cebu),January,2027
+02 January 2027 - 11:27 AM-10.3300-125.7900-2.1,02 January 2027 - 11:27 AM,10.33,125.79,23.0,2.1,023  km S 82° E of Loreto (Dinagat Islands),January,2027
+02 January 2027 - 10:39 AM-7.8000-126.9200-2.5,02 January 2027 - 10:39 AM,7.8,126.92,12.0,2.5,046  km N 58° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 10:18 AM-7.7900-126.9200-3.1,02 January 2027 - 10:18 AM,7.79,126.92,14.0,3.1,046  km N 58° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 10:11 AM-15.0800-119.7100-2.5,02 January 2027 - 10:11 AM,15.08,119.71,7.0,2.5,038  km S 76° W of Cabangan (Zambales),January,2027
+02 January 2027 - 09:21 AM-7.7300-124.7500-1.9,02 January 2027 - 09:21 AM,7.73,124.75,29.0,1.9,001  km S 34° E of Kalilangan (Bukidnon),January,2027
+02 January 2027 - 09:17 AM-5.4000-125.2300-3.1,02 January 2027 - 09:17 AM,5.4,125.23,34.0,3.1,022  km S 86° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),January,2027
+02 January 2027 - 08:48 AM-7.4300-127.7400-2.7,02 January 2027 - 08:48 AM,7.43,127.74,17.0,2.7,132  km S 83° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 08:37 AM-18.6500-120.7900-1.5,02 January 2027 - 08:37 AM,18.65,120.79,6.0,1.5,010  km N 01° E of Pagudpud (Ilocos Norte),January,2027
+02 January 2027 - 08:19 AM-7.7100-127.2600-3.6,02 January 2027 - 08:19 AM,7.71,127.26,10.0,3.6,079  km N 79° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 08:11 AM-7.7400-127.0500-2.4,02 January 2027 - 08:11 AM,7.74,127.05,18.0,2.4,057  km N 72° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 07:01 AM-15.5200-121.2600-2.0,02 January 2027 - 07:01 AM,15.52,121.26,4.0,2.0,011  km N 51° W of Gabaldon (Nueva Ecija),January,2027
+02 January 2027 - 07:01 AM-7.5900-126.8600-4.9,02 January 2027 - 07:01 AM,7.59,126.86,6.0,4.9,033  km N 87° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 06:44 AM-8.0200-125.3700-1.5,02 January 2027 - 06:44 AM,8.02,125.37,20.0,1.5,010  km S 49° E of Cabanglasan (Bukidnon),January,2027
+02 January 2027 - 06:40 AM-9.3900-125.9900-1.5,02 January 2027 - 06:40 AM,9.39,125.99,30.0,1.5,005  km N 67° E of Carrascal (Surigao Del Sur),January,2027
+02 January 2027 - 05:41 AM-7.6200-126.6000-1.8,02 January 2027 - 05:41 AM,7.62,126.6,30.0,1.8,007  km N 46° E of Baganga (Davao Oriental),January,2027
+02 January 2027 - 05:36 AM-7.3400-126.6500-1.7,02 January 2027 - 05:36 AM,7.34,126.65,20.0,1.7,010  km N 84° E of Caraga (Davao Oriental),January,2027
+02 January 2027 - 05:32 AM-7.5800-124.7900-1.8,02 January 2027 - 05:32 AM,7.58,124.79,34.0,1.8,009  km S 47° E of Wao (Lanao Del Sur),January,2027
+02 January 2027 - 05:06 AM-5.5000-125.9500-2.2,02 January 2027 - 05:06 AM,5.5,125.95,121.0,2.2,057  km S 37° E of Jose Abad Santos (Davao Occidental),January,2027
+02 January 2027 - 03:19 AM-10.3900-123.1900-1.7,02 January 2027 - 03:19 AM,10.39,123.19,5.0,1.7,002  km N 77° W of City Of Canlaon (Negros Oriental),January,2027
+02 January 2027 - 03:19 AM-10.4000-123.2200-1.8,02 January 2027 - 03:19 AM,10.4,123.22,4.0,1.8,001  km N 05° W of City Of Canlaon (Negros Oriental),January,2027
+02 January 2027 - 02:19 AM-7.2800-126.1100-1.7,02 January 2027 - 02:19 AM,7.28,126.11,27.0,1.7,005  km S 24° W of Maragusan (Davao De Oro),January,2027
+02 January 2027 - 02:03 AM-7.4000-124.5000-2.1,02 January 2027 - 02:03 AM,7.4,124.5,28.0,2.1,007  km N 74° W of Alamada (Cotabato),January,2027
+02 January 2027 - 12:35 AM-10.4500-125.1200-1.8,02 January 2027 - 12:35 AM,10.45,125.12,33.0,1.8,010  km N 55° W of Hinunangan (Southern Leyte),January,2027
+02 January 2027 - 12:31 AM-5.7800-125.4600-1.8,02 January 2027 - 12:31 AM,5.78,125.46,18.0,1.8,025  km S 53° W of Jose Abad Santos (Davao Occidental),January,2027
+02 January 2027 - 12:18 AM-9.4600-125.4800-2.3,02 January 2027 - 12:18 AM,9.46,125.48,29.0,2.3,010  km S 86° W of Alegria (Surigao Del Norte),January,2027
+02 January 2027 - 12:12 AM-13.7100-120.6200-1.9,02 January 2027 - 12:12 AM,13.71,120.62,89.0,1.9,014  km S 07° W of Calatagan (Batangas),January,2027
+01 January 2027 - 11:56 PM-15.1100-119.3300-1.9,01 January 2027 - 11:56 PM,15.11,119.33,6.0,1.9,072  km S 60° W of Palauig (Zambales),January,2027
+01 January 2027 - 11:09 PM-9.0700-126.1700-1.8,01 January 2027 - 11:09 PM,9.07,126.17,41.0,1.8,000  km West of City Of Tandag (Surigao Del Sur),January,2027
+01 January 2027 - 10:47 PM-12.6600-123.5700-2.5,01 January 2027 - 10:47 PM,12.66,123.57,18.0,2.5,010  km N 79° W of Monreal (Masbate),January,2027
+01 January 2027 - 10:45 PM-12.8500-122.9700-1.4,01 January 2027 - 10:45 PM,12.85,122.97,6.0,1.4,030  km S 02° W of San Pascual (Masbate),January,2027
+01 January 2027 - 10:18 PM-9.2600-123.1900-2.1,01 January 2027 - 10:18 PM,9.26,123.19,7.0,2.1,006  km S 69° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 09:48 PM-11.3600-124.6100-1.9,01 January 2027 - 09:48 PM,11.36,124.61,25.0,1.9,008  km N 26° W of Capoocan (Leyte),January,2027
+01 January 2027 - 09:17 PM-15.5800-119.9900-1.6,01 January 2027 - 09:17 PM,15.58,119.99,36.0,1.6,007  km N 29° E of Masinloc (Zambales),January,2027
+01 January 2027 - 09:15 PM-9.2500-123.1100-2.0,01 January 2027 - 09:15 PM,9.25,123.11,9.0,2.0,015  km S 75° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 09:12 PM-9.2800-123.1800-3.4,01 January 2027 - 09:12 PM,9.28,123.18,2.0,3.4,007  km S 88° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 09:11 PM-9.2700-123.1600-1.7,01 January 2027 - 09:11 PM,9.27,123.16,10.0,1.7,010  km S 80° W of Valencia (Negros Oriental),January,2027
+01 January 2027 - 07:57 PM-13.2800-120.1400-2.1,01 January 2027 - 07:57 PM,13.28,120.14,4.0,2.1,038  km S 67° W of Paluan (Occidental Mindoro),January,2027
+01 January 2027 - 07:52 PM-9.8700-126.1100-1.6,01 January 2027 - 07:52 PM,9.87,126.11,28.0,1.6,001  km N 32° E of Pilar (Surigao Del Norte),January,2027
+01 January 2027 - 07:43 PM-8.9600-126.5100-2.0,01 January 2027 - 07:43 PM,8.96,126.51,27.0,2.0,023  km N 78° E of Cagwait (Surigao Del Sur),January,2027
+01 January 2027 - 07:36 PM-13.7500-120.6400-1.8,01 January 2027 - 07:36 PM,13.75,120.64,101.0,1.8,010  km S 06° E of Calatagan (Batangas),January,2027
+01 January 2027 - 06:17 PM-10.4200-123.1900-3.0,01 January 2027 - 06:17 PM,10.42,123.19,6.0,3.0,005  km N 30° W of City Of Canlaon (Negros Oriental),January,2027
+01 January 2027 - 06:09 PM-12.7900-123.0900-1.9,01 January 2027 - 06:09 PM,12.79,123.09,5.0,1.9,021  km S 53° W of Claveria (Masbate),January,2027
+01 January 2027 - 05:45 PM-5.5300-126.1400-2.4,01 January 2027 - 05:45 PM,5.53,126.14,72.0,2.4,069  km S 52° E of Jose Abad Santos (Davao Occidental),January,2027
+01 January 2027 - 05:34 PM-9.6200-126.1400-1.9,01 January 2027 - 05:34 PM,9.62,126.14,34.0,1.9,018  km S 31° E of Dapa (Surigao Del Norte),January,2027
+01 January 2027 - 05:13 PM-9.6400-126.1200-1.6,01 January 2027 - 05:13 PM,9.64,126.12,34.0,1.6,015  km S 30° E of Dapa (Surigao Del Norte),January,2027
+01 January 2027 - 03:55 PM-12.1600-124.5200-2.1,01 January 2027 - 03:55 PM,12.16,124.52,12.0,2.1,013  km N 38° W of City Of Calbayog (Samar),January,2027
+01 January 2027 - 03:45 PM-9.6800-126.1200-1.3,01 January 2027 - 03:45 PM,9.68,126.12,33.0,1.3,011  km S 41° E of Dapa (Surigao Del Norte),January,2027
+01 January 2027 - 03:27 PM-13.4900-123.8900-1.7,01 January 2027 - 03:27 PM,13.49,123.89,45.0,1.7,023  km N 50° E of City Of Tabaco (Albay),January,2027
 01 January 2027 - 03:24 PM-7.3500-126.6700-1.7,01 January 2027 - 03:24 PM,7.35,126.67,18.0,1.7,012  km N 78° E of Caraga (Davao Oriental),January,2027
-01 January 2027 - 01:37 PM-9.6000-126.1300-2.0,01 January 2027 - 01:37 PM,9.6,126.13,18.0,2.0,019  km S 85° E of Socorro (Surigao Del Norte),January,2027
-01 January 2027 - 12:11 PM-14.8500-121.4800-1.5,01 January 2027 - 12:11 PM,14.85,121.48,3.0,1.5,018  km N 56° W of General Nakar (Quezon),January,2027
-01 January 2027 - 12:04 PM-5.5800-125.2100-1.7,01 January 2027 - 12:04 PM,5.58,125.21,1.0,1.7,026  km S 01° E of Glan (Sarangani),January,2027
-01 January 2027 - 11:52 AM-6.3600-124.7900-1.4,01 January 2027 - 11:52 AM,6.36,124.79,12.0,1.4,005  km S 76° E of Surallah (South Cotabato),January,2027
-01 January 2027 - 11:36 AM-9.5100-126.5000-1.6,01 January 2027 - 11:36 AM,9.51,126.5,33.0,1.6,042  km N 52° E of Cortes (Surigao Del Sur),January,2027
-01 January 2027 - 11:36 AM-13.7200-120.5700-2.0,01 January 2027 - 11:36 AM,13.72,120.57,30.0,2.0,014  km S 27° W of Calatagan (Batangas),January,2027
-01 January 2027 - 11:18 AM-8.6800-124.8400-2.5,01 January 2027 - 11:18 AM,8.68,124.84,23.0,2.5,010  km S 47° E of Balingasag (Misamis Oriental),January,2027
-01 January 2027 - 10:05 AM-8.5400-124.8400-2.3,01 January 2027 - 10:05 AM,8.54,124.84,23.0,2.3,005  km N 77° W of Malitbog (Bukidnon),January,2027
-01 January 2027 - 09:53 AM-8.7100-124.8500-2.8,01 January 2027 - 09:53 AM,8.71,124.85,9.0,2.8,009  km S 64° E of Balingasag (Misamis Oriental),January,2027
+01 January 2027 - 01:37 PM-9.5900-126.1500-2.0,01 January 2027 - 01:37 PM,9.59,126.15,6.0,2.0,020  km S 80° E of Socorro (Surigao Del Norte),January,2027
+01 January 2027 - 12:11 PM-14.8600-121.5300-1.4,01 January 2027 - 12:11 PM,14.86,121.53,21.0,1.4,015  km N 41° W of General Nakar (Quezon),January,2027
+01 January 2027 - 12:04 PM-5.7800-125.3300-2.2,01 January 2027 - 12:04 PM,5.78,125.33,23.0,2.2,015  km S 71° E of Glan (Sarangani),January,2027
+01 January 2027 - 11:51 AM-5.8900-124.4500-1.8,01 January 2027 - 11:51 AM,5.89,124.45,45.0,1.8,020  km S 15° W of Maitum (Sarangani),January,2027
+01 January 2027 - 11:36 AM-9.5200-126.3400-1.9,01 January 2027 - 11:36 AM,9.52,126.34,22.0,1.9,032  km N 31° E of Cortes (Surigao Del Sur),January,2027
+01 January 2027 - 11:36 AM-13.7500-120.4300-2.0,01 January 2027 - 11:36 AM,13.75,120.43,64.0,2.0,020  km N 79° E of Looc (Occidental Mindoro),January,2027
+01 January 2027 - 11:18 AM-8.6100-124.7900-2.3,01 January 2027 - 11:18 AM,8.61,124.79,8.0,2.3,004  km N 39° E of Villanueva (Misamis Oriental),January,2027
+01 January 2027 - 10:05 AM-8.6900-124.8200-2.6,01 January 2027 - 10:05 AM,8.69,124.82,2.0,2.6,008  km S 37° E of Balingasag (Misamis Oriental),January,2027
+01 January 2027 - 09:53 AM-8.6800-124.8300-2.9,01 January 2027 - 09:53 AM,8.68,124.83,29.0,2.9,008  km N 67° E of Jasaan (Misamis Oriental),January,2027
 01 January 2027 - 09:41 AM-17.1700-121.9700-1.4,01 January 2027 - 09:41 AM,17.17,121.97,30.0,1.4,007  km N 77° E of Quirino (Isabela),January,2027
 01 January 2027 - 08:45 AM-9.6300-126.1700-1.4,01 January 2027 - 08:45 AM,9.63,126.17,43.0,1.4,017  km S 06° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 08:33 AM-7.5000-123.3300-1.9,01 January 2027 - 08:33 AM,7.5,123.33,33.0,1.9,001  km N 81° W of Dimataling (Zamboanga Del Sur),January,2027
-01 January 2027 - 08:25 AM-12.8600-122.5100-2.0,01 January 2027 - 08:25 AM,12.86,122.51,33.0,2.0,041  km N 01° W of Magdiwang (Romblon),January,2027
+01 January 2027 - 08:33 AM-7.4800-123.5800-1.8,01 January 2027 - 08:33 AM,7.48,123.58,17.0,1.8,019  km N 84° E of Tabina (Zamboanga Del Sur),January,2027
+01 January 2027 - 08:25 AM-12.8700-122.5200-2.1,01 January 2027 - 08:25 AM,12.87,122.52,30.0,2.1,042  km N 01° E of Magdiwang (Romblon),January,2027
 01 January 2027 - 07:59 AM-5.5100-125.2800-2.3,01 January 2027 - 07:59 AM,5.51,125.28,9.0,2.3,019  km N 57° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),January,2027
-01 January 2027 - 07:51 AM-9.6000-126.2700-1.9,01 January 2027 - 07:51 AM,9.6,126.27,30.0,1.9,024  km S 32° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 07:30 AM-7.2500-126.7200-2.0,01 January 2027 - 07:30 AM,7.25,126.72,27.0,2.0,021  km N 77° E of Manay (Davao Oriental),January,2027
-01 January 2027 - 07:28 AM-7.7200-127.1200-2.8,01 January 2027 - 07:28 AM,7.72,127.12,23.0,2.8,064  km N 76° E of Baganga (Davao Oriental),January,2027
+01 January 2027 - 07:51 AM-9.5000-126.1900-2.0,01 January 2027 - 07:51 AM,9.5,126.19,32.0,2.0,024  km N 01° E of Cortes (Surigao Del Sur),January,2027
+01 January 2027 - 07:30 AM-7.2300-126.7700-2.6,01 January 2027 - 07:30 AM,7.23,126.77,30.0,2.6,025  km S 64° E of Caraga (Davao Oriental),January,2027
+01 January 2027 - 07:28 AM-7.8100-127.1600-2.7,01 January 2027 - 07:28 AM,7.81,127.16,12.0,2.7,070  km N 69° E of Baganga (Davao Oriental),January,2027
 01 January 2027 - 07:13 AM-9.2400-126.1900-2.0,01 January 2027 - 07:13 AM,9.24,126.19,29.0,2.0,004  km S 09° W of Cortes (Surigao Del Sur),January,2027
-01 January 2027 - 07:00 AM-7.7400-127.1100-2.5,01 January 2027 - 07:00 AM,7.74,127.11,23.0,2.5,063  km N 73° E of Baganga (Davao Oriental),January,2027
+01 January 2027 - 07:00 AM-7.6000-127.5100-3.0,01 January 2027 - 07:00 AM,7.6,127.51,3.0,3.0,105  km N 89° E of Baganga (Davao Oriental),January,2027
 01 January 2027 - 06:52 AM-18.2400-120.0500-3.1,01 January 2027 - 06:52 AM,18.24,120.05,123.0,3.1,052  km N 62° W of Currimao (Ilocos Norte),January,2027
-01 January 2027 - 06:10 AM-15.5800-120.0300-1.6,01 January 2027 - 06:10 AM,15.58,120.03,59.0,1.6,009  km N 57° E of Masinloc (Zambales),January,2027
-01 January 2027 - 06:05 AM-12.8700-123.0500-2.1,01 January 2027 - 06:05 AM,12.87,123.05,8.0,2.1,021  km S 81° W of Claveria (Masbate),January,2027
-01 January 2027 - 04:58 AM-15.3700-119.4100-2.7,01 January 2027 - 04:58 AM,15.37,119.41,13.0,2.7,061  km N 85° W of Iba (Zambales),January,2027
-01 January 2027 - 04:54 AM-10.9500-123.9500-2.8,01 January 2027 - 04:54 AM,10.95,123.95,8.0,2.8,011  km S 16° W of City Of Bogo (Cebu),January,2027
-01 January 2027 - 04:32 AM-11.1200-124.1700-1.8,01 January 2027 - 04:32 AM,11.12,124.17,5.0,1.8,023  km N 70° E of City Of Bogo (Cebu),January,2027
-01 January 2027 - 02:49 AM-18.9700-120.3800-2.8,01 January 2027 - 02:49 AM,18.97,120.38,30.0,2.8,058  km N 29° W of Burgos (Ilocos Norte),January,2027
-01 January 2027 - 02:18 AM-5.8900-124.4600-2.0,01 January 2027 - 02:18 AM,5.89,124.46,19.0,2.0,022  km S 59° W of Kiamba (Sarangani),January,2027
-01 January 2027 - 02:10 AM-9.1300-126.3000-1.4,01 January 2027 - 02:10 AM,9.13,126.3,32.0,1.4,014  km N 32° E of Tago (Surigao Del Sur),January,2027
-01 January 2027 - 02:10 AM-18.5800-121.4600-2.1,01 January 2027 - 02:10 AM,18.58,121.46,74.0,2.1,015  km N 02° E of Abulug (Cagayan),January,2027
+01 January 2027 - 06:10 AM-15.6000-120.0200-1.5,01 January 2027 - 06:10 AM,15.6,120.02,57.0,1.5,010  km S 74° E of Candelaria (Zambales),January,2027
+01 January 2027 - 06:05 AM-12.8500-123.2000-2.2,01 January 2027 - 06:05 AM,12.85,123.2,26.0,2.2,007  km S 44° W of Claveria (Masbate),January,2027
+01 January 2027 - 04:58 AM-15.3700-119.3300-2.7,01 January 2027 - 04:58 AM,15.37,119.33,15.0,2.7,063  km S 83° W of Palauig (Zambales),January,2027
+01 January 2027 - 04:54 AM-10.8900-123.9200-2.7,01 January 2027 - 04:54 AM,10.89,123.92,2.0,2.7,018  km S 20° W of City Of Bogo (Cebu),January,2027
+01 January 2027 - 04:32 AM-11.1200-124.1300-2.0,01 January 2027 - 04:32 AM,11.12,124.13,6.0,2.0,018  km N 63° E of City Of Bogo (Cebu),January,2027
+01 January 2027 - 02:49 AM-18.7100-120.3900-2.6,01 January 2027 - 02:49 AM,18.71,120.39,22.0,2.6,034  km N 50° W of Burgos (Ilocos Norte),January,2027
+01 January 2027 - 02:18 AM-5.9600-124.2200-1.9,01 January 2027 - 02:18 AM,5.96,124.22,22.0,1.9,028  km S 07° E of Palimbang (Sultan Kudarat),January,2027
+01 January 2027 - 02:10 AM-9.2100-126.2800-1.5,01 January 2027 - 02:10 AM,9.21,126.28,26.0,1.5,012  km S 53° E of Cortes (Surigao Del Sur),January,2027
+01 January 2027 - 02:10 AM-18.7600-121.1100-1.9,01 January 2027 - 02:10 AM,18.76,121.11,30.0,1.9,017  km N 08° E of Claveria (Cagayan),January,2027
 01 January 2027 - 02:01 AM-9.6200-126.3100-1.5,01 January 2027 - 02:01 AM,9.62,126.31,33.0,1.5,024  km S 43° E of General Luna (Surigao Del Norte),January,2027
-01 January 2027 - 01:52 AM-17.4000-120.7700-1.8,01 January 2027 - 01:52 AM,17.4,120.77,33.0,1.8,006  km N 69° W of Boliney (Abra),January,2027
-01 January 2027 - 01:33 AM-16.4600-121.0500-2.4,01 January 2027 - 01:33 AM,16.46,121.05,33.0,2.4,009  km S 17° E of Ambaguio (Nueva Vizcaya),January,2027
+01 January 2027 - 01:52 AM-17.4600-120.8100-1.8,01 January 2027 - 01:52 AM,17.46,120.81,40.0,1.8,005  km N 72° W of Bucloc (Abra),January,2027
+01 January 2027 - 01:33 AM-16.5200-120.9800-2.1,01 January 2027 - 01:33 AM,16.52,120.98,18.0,2.1,005  km S 81° W of Ambaguio (Nueva Vizcaya),January,2027
 01 January 2027 - 12:39 AM-9.3200-126.3300-1.4,01 January 2027 - 12:39 AM,9.32,126.33,35.0,1.4,016  km N 73° E of Cortes (Surigao Del Sur),January,2027
-01 January 2027 - 12:03 AM-8.9000-122.6900-2.4,01 January 2027 - 12:03 AM,8.9,122.69,16.0,2.4,042  km S 65° W of Siaton (Negros Oriental),January,2027
+01 January 2027 - 12:03 AM-8.9200-122.7200-2.5,01 January 2027 - 12:03 AM,8.92,122.72,2.0,2.5,037  km S 66° W of Siaton (Negros Oriental),January,2027
 31 December 2026 - 11:34 PM-8.6500-126.5300-1.8,31 December 2026 - 11:34 PM,8.65,126.53,23.0,1.8,030  km S 58° E of Marihatag (Surigao Del Sur),January,2027
-31 December 2026 - 11:19 PM-20.7700-122.2500-2.6,31 December 2026 - 11:19 PM,20.77,122.25,147.0,2.6,043  km S 88° E of Itbayat (Batanes),January,2027
-31 December 2026 - 10:44 PM-18.3100-121.5200-1.7,31 December 2026 - 10:44 PM,18.31,121.52,35.0,1.7,009  km N 71° E of Santa Marcela (Apayao),January,2027
-31 December 2026 - 10:43 PM-17.6200-122.6300-3.5,31 December 2026 - 10:43 PM,17.62,122.63,40.0,3.5,048  km N 48° E of Divilacan (Isabela),January,2027
-31 December 2026 - 10:33 PM-6.9900-126.7600-2.1,31 December 2026 - 10:33 PM,6.99,126.76,158.0,2.1,034  km S 45° E of Manay (Davao Oriental),January,2027
-31 December 2026 - 09:53 PM-11.1400-126.4600-4.0,31 December 2026 - 09:53 PM,11.14,126.46,7.0,4.0,082  km N 82° E of Guiuan (Eastern Samar),January,2027
-31 December 2026 - 09:50 PM-16.1300-120.0700-2.3,31 December 2026 - 09:50 PM,16.13,120.07,11.0,2.3,008  km N 24° W of Sual (Pangasinan),January,2027
-31 December 2026 - 09:22 PM-11.1400-126.4500-4.3,31 December 2026 - 09:22 PM,11.14,126.45,3.0,4.3,081  km N 87° E of Mercedes (Eastern Samar),January,2027
-31 December 2026 - 09:00 PM-11.1700-126.7200-3.5,31 December 2026 - 09:00 PM,11.17,126.72,32.0,3.5,110  km N 82° E of Guiuan (Eastern Samar),January,2027
-31 December 2026 - 06:50 PM-9.4900-126.1700-1.8,31 December 2026 - 06:50 PM,9.49,126.17,34.0,1.8,024  km N 07° W of Cortes (Surigao Del Sur),January,2027
-31 December 2026 - 06:39 PM-5.4800-124.9100-3.6,31 December 2026 - 06:39 PM,5.48,124.91,34.0,3.6,044  km S 13° W of Maasim (Sarangani),January,2027
+31 December 2026 - 11:19 PM-20.8300-122.5400-3.4,31 December 2026 - 11:19 PM,20.83,122.54,122.0,3.4,073  km N 55° E of Basco (Batanes),January,2027
+31 December 2026 - 10:44 PM-18.3300-121.0800-1.8,31 December 2026 - 10:44 PM,18.33,121.08,23.0,1.8,009  km N 24° E of Calanasan (Apayao),January,2027
+31 December 2026 - 10:43 PM-17.6100-122.6300-3.5,31 December 2026 - 10:43 PM,17.61,122.63,33.0,3.5,047  km N 49° E of Divilacan (Isabela),January,2027
+31 December 2026 - 10:33 PM-6.9900-126.5500-2.0,31 December 2026 - 10:33 PM,6.99,126.55,187.0,2.0,013  km S 62° E of Tarragona (Davao Oriental),January,2027
+31 December 2026 - 09:53 PM-11.1400-126.4600-4.2,31 December 2026 - 09:53 PM,11.14,126.46,15.0,4.2,081  km N 82° E of Guiuan (Eastern Samar),January,2027
+31 December 2026 - 09:50 PM-16.1900-120.1000-2.3,31 December 2026 - 09:50 PM,16.19,120.1,3.0,2.3,014  km N 01° E of Sual (Pangasinan),January,2027
+31 December 2026 - 09:22 PM-11.1500-126.4400-4.3,31 December 2026 - 09:22 PM,11.15,126.44,21.0,4.3,079  km N 81° E of Guiuan (Eastern Samar),January,2027
+31 December 2026 - 09:00 PM-11.1800-126.4000-3.5,31 December 2026 - 09:00 PM,11.18,126.4,16.0,3.5,075  km N 78° E of Guiuan (Eastern Samar),January,2027
+31 December 2026 - 06:50 PM-9.5200-126.1500-2.1,31 December 2026 - 06:50 PM,9.52,126.15,30.0,2.1,023  km S 61° E of Socorro (Surigao Del Norte),January,2027
+31 December 2026 - 06:39 PM-5.4500-124.8800-3.6,31 December 2026 - 06:39 PM,5.45,124.88,21.0,3.6,047  km S 16° W of Maasim (Sarangani),January,2027
 31 December 2026 - 06:34 PM-13.6100-119.9100-2.0,31 December 2026 - 06:34 PM,13.61,119.91,28.0,2.0,036  km S 41° W of Lubang (Occidental Mindoro),January,2027
 31 December 2026 - 05:43 PM-12.8500-122.9000-1.9,31 December 2026 - 05:43 PM,12.85,122.9,2.0,1.9,032  km S 15° W of San Pascual (Masbate),January,2027
 31 December 2026 - 05:09 PM-12.5700-123.5500-1.8,31 December 2026 - 05:09 PM,12.57,123.55,3.0,1.8,015  km S 58° W of Monreal (Masbate),January,2027
